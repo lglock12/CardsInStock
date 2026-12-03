@@ -1304,16 +1304,16 @@
       "status": "VERIFIED",
       "query": "\"2024-25\" \"Topps\" \"Finest\" \"UEFA\" \"Hobby\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222024-25%22+%22Topps%22+%22Finest%22+%22UEFA%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 7,
+      "candidate_count": 4,
       "best": {
         "title": "[RIP&SHIP] Topps Finest UEFA Club Competitions 2024/25 - Hobby Box",
         "url": "https://www.ebay.com/itm/800645925983?nordt=true",
-        "item_price": 325.37,
-        "shipping": 54.41,
-        "delivered_price": 379.78,
-        "comparison_price": 379.78,
+        "item_price": 324.06,
+        "shipping": 54.19,
+        "delivered_price": 378.25,
+        "comparison_price": 378.25,
         "shipping_known": true,
-        "shipping_text": "$54.41",
+        "shipping_text": "$54.19",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "sportycardsit",
@@ -1355,10 +1355,10 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 379.78,
-        "snapshot_date": "2026-12-02",
-        "updated_at": "2026-12-02T15:10:04.126926+00:00",
-        "listing_count": 7,
+        "floor": 378.25,
+        "snapshot_date": "2026-12-03",
+        "updated_at": "2026-12-03T17:20:38.220842+00:00",
+        "listing_count": 4,
         "stale": false,
         "freshness_days": 0.0
       }
@@ -6714,7 +6714,7 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"UEFA\" \"Blaster\" \"box\" -women -womens -\"women's\" -chrome -merlin -finest -sapphire -deco -museum -inception -pristine -\"stadium club\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22UEFA%22+%22Blaster%22+%22box%22+-women+-womens+-%22women%27s%22+-chrome+-merlin+-finest+-sapphire+-deco+-museum+-inception+-pristine+-%22stadium+club%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 20,
+      "candidate_count": 18,
       "best": {
         "title": "2025-26 Topps Flagship Edition UEFA Soccer Blaster Box FACTORY SEALED",
         "url": "https://www.ebay.com/itm/398305604934?nordt=true",
@@ -6766,9 +6766,9 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 31.52,
-        "snapshot_date": "2026-12-02",
-        "updated_at": "2026-12-02T15:10:04.126926+00:00",
-        "listing_count": 20,
+        "snapshot_date": "2026-12-03",
+        "updated_at": "2026-12-03T17:20:38.220842+00:00",
+        "listing_count": 18,
         "stale": false,
         "freshness_days": 0.0
       }
@@ -7785,21 +7785,21 @@
       "status": "VERIFIED",
       "query": "\"OP-02\" \"One Piece\" \"Booster Box\" -Japanese -Japan -JP -case -\"starter deck\" -\"double pack\" -\"sleeved booster\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22OP-02%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 29,
+      "candidate_count": 28,
       "best": {
-        "title": "One Piece Paramount War Booster Box One Piece OP02 Sealed English",
-        "url": "https://www.ebay.com/itm/900134506135?nordt=true",
-        "item_price": 459.99,
-        "shipping": 7.53,
-        "delivered_price": 467.52,
-        "comparison_price": 467.52,
+        "title": "One Piece TCG Paramount War Booster Box OP-02 (JPN)",
+        "url": "https://www.ebay.com/itm/375792365340?nordt=true",
+        "item_price": 300.0,
+        "shipping": 33.8,
+        "delivered_price": 333.8,
+        "comparison_price": 333.8,
         "shipping_known": true,
-        "shipping_text": "$7.53",
+        "shipping_text": "$33.80",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "jamiecatalano",
-        "listing_id": "900134506135",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/KYUAAeSwGwxrDYJ4/s-l1600.jpg"
+        "seller": "pineberry0411",
+        "listing_id": "375792365340",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/0-MAAOSw-p1lJpnl/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -7836,10 +7836,10 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 467.52,
-        "snapshot_date": "2026-12-02",
-        "updated_at": "2026-12-02T15:10:04.126926+00:00",
-        "listing_count": 29,
+        "floor": 333.8,
+        "snapshot_date": "2026-12-03",
+        "updated_at": "2026-12-03T17:20:38.220842+00:00",
+        "listing_count": 28,
         "stale": false,
         "freshness_days": 0.0
       }
@@ -8341,8 +8341,8 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 178.49,
-        "snapshot_date": "2026-12-02",
-        "updated_at": "2026-12-02T15:10:04.126926+00:00",
+        "snapshot_date": "2026-12-03",
+        "updated_at": "2026-12-03T17:20:38.220842+00:00",
         "listing_count": 30,
         "stale": false,
         "freshness_days": 0.0
@@ -8845,8 +8845,8 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 835.99,
-        "snapshot_date": "2026-12-02",
-        "updated_at": "2026-12-02T15:10:04.126926+00:00",
+        "snapshot_date": "2026-12-03",
+        "updated_at": "2026-12-03T17:20:38.220842+00:00",
         "listing_count": 21,
         "stale": false,
         "freshness_days": 0.0
