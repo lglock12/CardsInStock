@@ -607,7 +607,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 16,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     },
     "2024-25-merlin-uefa-hobby": {
@@ -715,21 +715,21 @@
       "status": "VERIFIED",
       "query": "\"2024-25\" \"Topps\" \"Chrome\" \"UEFA\" \"Blaster\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222024-25%22+%22Topps%22+%22Chrome%22+%22UEFA%22+%22Blaster%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 10,
+      "candidate_count": 9,
       "best": {
-        "title": "2024/25 UEFA Topps Chrome Soccer Football Blaster Box 28 Cards Yamal Mbappe",
-        "url": "https://www.ebay.com/itm/297928954407?nordt=true",
-        "item_price": 44.95,
-        "shipping": 9.95,
-        "delivered_price": 54.9,
-        "comparison_price": 54.9,
+        "title": "2024-25 Topps Chrome UEFA Club Competitions Value Blaster Box New Factory Sealed",
+        "url": "https://www.ebay.com/itm/237164454805?nordt=true",
+        "item_price": 39.95,
+        "shipping": 5.99,
+        "delivered_price": 45.94,
+        "comparison_price": 45.94,
         "shipping_known": true,
-        "shipping_text": "$9.95",
+        "shipping_text": "$5.99",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "booneenterprises",
-        "listing_id": "297928954407",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/oJsAAeSwOw9pZTHU/s-l1600.jpg"
+        "seller": "topfindsusa",
+        "listing_id": "237164454805",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/2SAAAeSw5uVq6~ju/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -766,12 +766,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 54.9,
-        "snapshot_date": "2026-12-06",
-        "updated_at": "2026-12-06T11:54:24.349873+00:00",
-        "listing_count": 10,
-        "stale": true,
-        "freshness_days": 1.69
+        "floor": 45.94,
+        "snapshot_date": "2026-12-10",
+        "updated_at": "2026-12-10T09:36:19.485473+00:00",
+        "listing_count": 9,
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "2024-25-chrome-uefa-hobby": {
@@ -1587,7 +1587,7 @@
         "updated_at": "2026-12-09T20:56:56.726274+00:00",
         "listing_count": 2,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.53
       }
     },
     "2025-26-merlin-premier-league-value": {
@@ -3834,7 +3834,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 9,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     },
     "2025-26-chrome-uefa-mega": {
@@ -3904,7 +3904,7 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"Chrome\" \"UEFA\" \"Hobby\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Chrome%22+%22UEFA%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 27,
+      "candidate_count": 24,
       "best": {
         "title": "2025-26 Topps Chrome UEFA Club Competitions Sealed Hobby Box 1 Auto Guaranteed",
         "url": "https://www.ebay.com/itm/306924344023?nordt=true",
@@ -3956,11 +3956,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 330.42,
-        "snapshot_date": "2026-12-06",
-        "updated_at": "2026-12-06T11:54:24.349873+00:00",
-        "listing_count": 27,
-        "stale": true,
-        "freshness_days": 1.69
+        "snapshot_date": "2026-12-10",
+        "updated_at": "2026-12-10T09:36:19.485473+00:00",
+        "listing_count": 24,
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "2025-26-chrome-uefa-jumbo": {
@@ -6833,7 +6833,7 @@
         "updated_at": "2026-12-09T20:56:56.726274+00:00",
         "listing_count": 8,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.53
       }
     },
     "2025-26-premier-league-flagship-full-box": {
@@ -7551,7 +7551,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 3,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     },
     "2026-27-premier-league-flagship-value": {
@@ -7659,16 +7659,16 @@
       "status": "VERIFIED",
       "query": "\"2026-27\" \"Topps\" \"Premier League\" \"Hobby\" \"box\" -women -womens -\"women's\" -chrome -merlin -finest -sapphire -deco -museum -inception -pristine -\"stadium club\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222026-27%22+%22Topps%22+%22Premier+League%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22+-chrome+-merlin+-finest+-sapphire+-deco+-museum+-inception+-pristine+-%22stadium+club%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 18,
+      "candidate_count": 11,
       "best": {
         "title": "Topps Premier League Gold 2026/27 Trading Card Hobby Box PRE ORDER CONFIRMED",
         "url": "https://www.ebay.com/itm/257855099247?nordt=true",
-        "item_price": 266.25,
-        "shipping": 33.0,
-        "delivered_price": 299.25,
-        "comparison_price": 299.25,
+        "item_price": 267.53,
+        "shipping": 33.16,
+        "delivered_price": 300.69,
+        "comparison_price": 300.69,
         "shipping_known": true,
-        "shipping_text": "$33.00",
+        "shipping_text": "$33.16",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "ukmuham_e8jp0yn",
@@ -7710,12 +7710,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 299.25,
-        "snapshot_date": "2026-12-06",
-        "updated_at": "2026-12-06T11:54:24.349873+00:00",
-        "listing_count": 18,
-        "stale": true,
-        "freshness_days": 1.69
+        "floor": 300.69,
+        "snapshot_date": "2026-12-10",
+        "updated_at": "2026-12-10T09:36:19.485473+00:00",
+        "listing_count": 11,
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-01": {
@@ -7904,7 +7904,7 @@
         "updated_at": "2026-12-09T20:56:56.726274+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.53
       }
     },
     "one-piece-op-04": {
@@ -8093,7 +8093,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 25,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     },
     "one-piece-op-07": {
@@ -8215,11 +8215,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 227.52,
-        "snapshot_date": "2026-12-06",
-        "updated_at": "2026-12-06T11:54:24.349873+00:00",
+        "snapshot_date": "2026-12-10",
+        "updated_at": "2026-12-10T09:36:19.485473+00:00",
         "listing_count": 24,
-        "stale": true,
-        "freshness_days": 1.69
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-09": {
@@ -8408,7 +8408,7 @@
         "updated_at": "2026-12-09T20:56:56.726274+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.53
       }
     },
     "one-piece-op-12": {
@@ -8597,7 +8597,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     },
     "one-piece-op-15": {
@@ -8912,7 +8912,7 @@
         "updated_at": "2026-12-09T20:56:56.726274+00:00",
         "listing_count": 28,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.53
       }
     },
     "one-piece-eb-03": {
@@ -9101,7 +9101,7 @@
         "updated_at": "2026-12-09T05:45:14.571269+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.63
+        "freshness_days": 1.16
       }
     }
   }
