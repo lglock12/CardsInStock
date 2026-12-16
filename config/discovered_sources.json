@@ -270,6 +270,14 @@
   },
   {
     "product_id": "2025-26-chrome-uefa-hobby",
+    "seller": "Hobby Card Shop",
+    "url": "https://www.hobbycardshop.com/products/2025-2026-topps-chrome-uefa-club-competitions-soccer-hobby-box",
+    "title": "2025-2026 Topps Chrome UEFA Club Competitions Soccer Hobby Box",
+    "discovered": "2026-12-16",
+    "evidence": "auto-discovered from live retailer catalog; catalog price $429.99"
+  },
+  {
+    "product_id": "2025-26-chrome-uefa-hobby",
     "seller": "Monmouth Sports Cards",
     "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-hobby-box",
     "discovered": "2026-10-02",
