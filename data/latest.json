@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T12:01:43.422740+00:00",
+  "generated_at": "2026-12-19T17:02:14.569227+00:00",
   "catalog_count": 42,
-  "verified_count": 41,
+  "verified_count": 40,
   "observation_count": 161,
   "lowest_verified": {
     "2024-25-merlin-uefa-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-hobby-box",
@@ -26,7 +26,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-chrome-uefa-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-hobby-box",
@@ -47,7 +47,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-finest-uefa-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-finest-2025-26-uefa-club-competitions-soccer-hobby-box",
@@ -68,7 +68,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-chrome-premier-league-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2026-topps-chrome-premier-league-epl-soccer-hobby-box",
@@ -89,7 +89,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2026-27-premier-league-flagship-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/products/2026-27-topps-flagship-english-premier-league-value-box",
@@ -110,7 +110,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2026-27-premier-league-flagship-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/acs-sealed-5055307085220",
@@ -131,7 +131,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "one-piece-op-16": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "one-piece-op-16",
       "seller": "Double Infinity Gaming",
       "url": "https://doubleinfinitygaming.com/products/one-piece-card-game-time-of-battle-op-16-booster-box-presale-expected-release-date-june-12th-2026",
@@ -151,28 +151,28 @@
       "shipping_status": "TBD"
     },
     "2024-25-chrome-uefa-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
-      "seller": "Kutogo",
-      "url": "https://kutogo.com/product/2024-25-topps-chrome-uefa-club-competitions-hobby-box/",
+      "seller": "Burbank Sportscards",
+      "url": "https://burbankcards.com/products/2024-25-topps-uefa-club-competitions-chrome-soccer-hobby-box",
       "status": "VERIFIED",
-      "price": 214.95,
+      "price": 284.99,
       "shipping": 0.0,
-      "delivered_price": 214.95,
-      "cost_per_pack": 10.75,
+      "delivered_price": 284.99,
+      "cost_per_pack": 14.25,
       "currency": "USD",
       "reason": "canonical product and format matched",
       "source_kind": "discovered",
-      "title": "2024/25 Topps Chrome UEFA Club Competitions Hobby Box",
+      "title": "2024-25 Topps Chrome UEFA Club Competitions Soccer Hobby Box",
       "availability": "IN_STOCK",
-      "final_url": "https://kutogo.com/product/2024-25-topps-chrome-uefa-club-competitions-hobby-box/",
+      "final_url": "https://burbankcards.com/products/2024-25-topps-uefa-club-competitions-chrome-soccer-hobby-box",
       "http_status": 200,
-      "parser": "html_structured",
+      "parser": "shopify_product_json",
       "shipping_status": "KNOWN",
       "cost_per_pack_basis": "delivered"
     },
     "2024-25-merlin-uefa-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-blaster-box",
@@ -193,7 +193,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-chrome-premier-league-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2026-topps-chrome-premier-league-epl-soccer-blaster-box",
@@ -214,7 +214,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-chrome-uefa-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-blaster-box",
@@ -235,7 +235,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-merlin-premier-league-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-merlin-2025-26-english-premier-league-soccer-hobby-box",
@@ -256,7 +256,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-merlin-premier-league-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2026-topps-merlin-premier-league-soccer-blaster-box",
@@ -277,7 +277,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-uefa-flagship-hobby": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-uefa-club-competitions-2025-26-soccer-hobby-box",
@@ -298,7 +298,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     "2025-26-uefa-flagship-value": {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-flagship-club-competitions-soccer-blaster-box",
@@ -321,7 +321,7 @@
   },
   "observations": [
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2023-24-finest-uefa-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/shop/football-cards/2023-24-topps-uefa-club-competitions-finest-soccer-hobby-box/",
@@ -342,7 +342,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Topps",
       "url": "https://www.topps.com/products/2024-25-topps-merlin-ucc-hobby-box",
@@ -356,7 +356,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2024-25-topps-uefa-club-competitions-merlin-chrome-soccer-hobby-box",
@@ -370,7 +370,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2024-25-topps-uefa-club-competitions-merlin-chrome-soccer-hobby-box/",
@@ -391,7 +391,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "CardCollector2",
       "url": "https://www.cardcollector2.com/products/2024-25-topps-chrome-merlin-soccer-hobby-box",
@@ -412,7 +412,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-value",
       "seller": "Best Buy",
       "url": "https://www.bestbuy.com/product/2024-25-topps-chrome-uefa-club-competitions-blaster-box/J3ZPGXCFY8/sku/6614364",
@@ -426,7 +426,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/index.php/i/2024-25-topps-uefa-club-competitions-chrome-soccer-hobby-box",
@@ -440,7 +440,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-finest-uefa-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2024-25-topps-uefa-club-competitions-finest-soccer-hobby-box",
@@ -454,7 +454,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-finest-uefa-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2024-25-topps-uefa-club-competitions-finest-soccer-hobby-box/",
@@ -475,7 +475,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-uefa-flagship-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2024-25-topps-uefa-club-competitions-soccer-hobby-box",
@@ -489,7 +489,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-uefa-flagship-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/shop/soccer-cards/2024-25-topps-uefa-club-competitions-soccer-hobby-box/",
@@ -510,7 +510,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Topps",
       "url": "https://www.topps.com/products/merlin-premier-league-2026-hobby-box",
@@ -524,7 +524,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Grand Slam Collectibles",
       "url": "https://onlyatgrandslam.com/collections/soccer-boxes",
@@ -538,7 +538,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2025-26-topps-chrome-uefa-club-competitions-soccer-blaster-box",
@@ -552,7 +552,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Target",
       "url": "https://www.target.com/p/-/A-1011060494",
@@ -566,7 +566,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Topps",
       "url": "https://www.topps.com/products/topps-chrome%C2%AE-uefa-club-competitions-2025-26-mega-box-1",
@@ -580,7 +580,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Target",
       "url": "https://www.target.com/p/-/A-1011060498",
@@ -594,7 +594,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Academy Sports + Outdoors",
       "url": "https://www.academy.com/p/topps-2025-26-chrome-uefa-mega-box",
@@ -604,11 +604,11 @@
       "delivered_price": null,
       "cost_per_pack": null,
       "currency": "USD",
-      "reason": "collector error: HTTPError: 403 Client Error: Forbidden for url: https://www.academy.com/p/topps-2025-26-chrome-uefa-mega-box",
+      "reason": "collector error: RuntimeError: retailer block/interstitial detected: captcha",
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2025-26-topps-chrome-uefa-club-competitions-soccer-mega-box",
@@ -622,7 +622,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2025-26-topps-uefa-club-competitions-chrome-soccer-mega-box/",
@@ -643,7 +643,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Walmart Marketplace - BiggSports",
       "url": "https://www.walmart.com/ip/20150212981",
@@ -653,11 +653,11 @@
       "delivered_price": null,
       "cost_per_pack": null,
       "currency": "USD",
-      "reason": "collector error: RuntimeError: retailer block/interstitial detected: captcha",
+      "reason": "collector error: HTTPError: 412 Client Error: Precondition Failed for url: https://www.walmart.com/ip/2025-26-Topps-Chrome-UEFA-Club-Competitions-Hobby-Box/20150212981",
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2025-26-topps-uefa-club-competitions-chrome-soccer-hobby-box/",
@@ -678,7 +678,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "CardCollector2",
       "url": "https://www.cardcollector2.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-hobby-box",
@@ -692,7 +692,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "JP Sports",
       "url": "https://jpsports.net/products/2025-26-topps-chrome-ucc-uefa-champions-league-soccer-hobby-box",
@@ -713,7 +713,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-hobby-box",
@@ -727,13 +727,13 @@
       "source_kind": "mapped",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=6cfef1af-eb60-49b1-8052-405e0c45afdb",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=2531ade7-487f-49e7-b128-0811172d5a3d",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-hobby-box",
@@ -754,7 +754,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "MP Sports Cards",
       "url": "https://www.mpsportscards.com/products/2025-26-topps-chrome-uefa-club-competition-soccer-hobby-box",
@@ -775,7 +775,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2025-26-topps-uefa-club-competitions-finest-soccer-hobby-box/",
@@ -796,7 +796,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2025-26-topps-uefa-club-competitions-finest-soccer-hobby-box",
@@ -810,7 +810,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "JP Sports",
       "url": "https://jpsports.net/products/2025-26-topps-uefa-club-competitions-soccer-value-blaster-box",
@@ -831,7 +831,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Badger Breaks",
       "url": "https://www.badgerbreaks.com/products/2025-26-topps-uefa-club-competitions-soccer-blaster-box",
@@ -852,7 +852,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-soccer-blaster-box",
@@ -873,7 +873,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Cardboard Legacy",
       "url": "https://shop.cardboardlegacy.com/product/2025-26-topps-uefa-club-competitions-soccer-blaster-box/",
@@ -887,7 +887,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Sportsamerica Sports Cards",
       "url": "https://sportsamericasportscards.com/2025-26-topps-uefa-club-competitions-blaster-box/",
@@ -901,7 +901,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Best Buy",
       "url": "https://www.bestbuy.com/product/2025-2026-topps-uefa-club-competitions-blaster-box/J3ZPGX2T9S",
@@ -915,7 +915,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2025-26-topps-uefa-club-competitions-soccer-hobby-box/",
@@ -936,7 +936,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/products/2025-26-topps-chrome-english-premier-league-soccer-blaster-box",
@@ -957,7 +957,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2026-topps-chrome-english-premier-league-soccer-blaster-box",
@@ -971,7 +971,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "BCK",
       "url": "https://shopbck.com/other-sports/",
@@ -992,7 +992,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Topps",
       "url": "https://www.topps.com/products/2026-topps-chrome-premier-league-hobby-box",
@@ -1006,7 +1006,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2026-topps-chrome-english-premier-league-soccer-hobby-box",
@@ -1020,7 +1020,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "CardCollector2",
       "url": "https://www.cardcollector2.com/products/2026-topps-chrome-premier-league-epl-soccer-hobby-box-presale",
@@ -1041,7 +1041,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Hobby Card Shop",
       "url": "https://www.hobbycardshop.com/products/2026-topps-chrome-english-premier-league-soccer-hobby-box",
@@ -1062,7 +1062,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Port City Sports Collectibles",
       "url": "https://portcitysportscollectibles.com/collections/soccer",
@@ -1076,7 +1076,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "RBI Cru 7",
       "url": "https://rbicru7.com/collections/soccer-boxes/blaster",
@@ -1090,7 +1090,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Grand Slam Collectibles",
       "url": "https://onlyatgrandslam.com/collections/soccer-boxes",
@@ -1104,7 +1104,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "BCK",
       "url": "https://shopbck.com/other-sports/",
@@ -1125,7 +1125,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/products/2026-27-topps-flagship-english-premier-league-value-box",
@@ -1146,7 +1146,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2026-27-topps-english-premier-league-soccer-blaster-box",
@@ -1160,7 +1160,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "RBI Cru 7",
       "url": "https://rbicru7.com/collections/soccer-boxes",
@@ -1174,7 +1174,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "BCK",
       "url": "https://shopbck.com/other-sports/",
@@ -1195,7 +1195,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/products/2026-27-topps-flagship-english-premier-league-hobby-box",
@@ -1216,7 +1216,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Steel City Collectibles",
       "url": "https://www.steelcitycollectibles.com/i/2026-27-topps-english-premier-league-soccer-hobby-box",
@@ -1230,7 +1230,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "one-piece-op-16",
       "seller": "Forge & Fire Gaming",
       "url": "https://forgeandfiregaming.com/one-piece/the-time-of-battle-booster-box-wave-2/",
@@ -1250,7 +1250,7 @@
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "one-piece-op-16",
       "seller": "DA Card World",
       "url": "https://www.dacardworld.com/gaming/one-piece-tcg-op-16-booster-box",
@@ -1264,7 +1264,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "one-piece-op-16",
       "seller": "Double Infinity Gaming",
       "url": "https://doubleinfinitygaming.com/products/one-piece-card-game-time-of-battle-op-16-booster-box-presale-expected-release-date-june-12th-2026",
@@ -1284,7 +1284,7 @@
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "one-piece-op-16",
       "seller": "GameNerdz",
       "url": "https://www.gamenerdz.com/one-piece-tcg-the-time-of-battle-booster-box-op-16",
@@ -1298,7 +1298,7 @@
       "source_kind": "mapped"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
       "seller": "Burbank Sportscards",
       "url": "https://burbankcards.com/products/2024-25-topps-uefa-club-competitions-chrome-soccer-hobby-box",
@@ -1319,7 +1319,7 @@
       "cost_per_pack_basis": "delivered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
       "seller": "East Coast Card Collector",
       "url": "https://eastcoastcardcollector.com/products/2024-25-topps-chrome-uefa-club-competitions-soccer-hobby-box",
@@ -1333,28 +1333,21 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
       "seller": "Kutogo",
       "url": "https://kutogo.com/product/2024-25-topps-chrome-uefa-club-competitions-hobby-box/",
-      "status": "VERIFIED",
-      "price": 214.95,
-      "shipping": 0.0,
-      "delivered_price": 214.95,
-      "cost_per_pack": 10.75,
+      "status": "UNKNOWN",
+      "price": null,
+      "shipping": null,
+      "delivered_price": null,
+      "cost_per_pack": null,
       "currency": "USD",
-      "reason": "canonical product and format matched",
-      "source_kind": "discovered",
-      "title": "2024/25 Topps Chrome UEFA Club Competitions Hobby Box",
-      "availability": "IN_STOCK",
-      "final_url": "https://kutogo.com/product/2024-25-topps-chrome-uefa-club-competitions-hobby-box/",
-      "http_status": 200,
-      "parser": "html_structured",
-      "shipping_status": "KNOWN",
-      "cost_per_pack_basis": "delivered"
+      "reason": "collector error: ConnectionError: HTTPSConnectionPool(host='kutogo.com', port=443): Max retries exceeded with url: /product/2024-25-topps-chrome-uefa-club-competitions-hobby-box/ (Caused by NewConnectionError(\"HTTPSConnection(host='kutogo.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-hobby",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2024-25-topps-chrome-uefa-club-competitions-soccer-hobby-box-pre-order",
@@ -1375,7 +1368,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-value",
       "seller": "Charm City Cards",
       "url": "https://www.charmcitycards.com/2024-25-topps-chrome-uefa-club-competitions-soccer-7.html",
@@ -1385,11 +1378,11 @@
       "delivered_price": null,
       "cost_per_pack": null,
       "currency": "USD",
-      "reason": "collector error: HTTPError: 404 Client Error: Not Found for url: https://www.charmcitycards.com/2024-25-topps-chrome-uefa-club-competitions-soccer-7.html",
+      "reason": "collector error: HTTPError: 403 Client Error: Forbidden for url: https://www.charmcitycards.com/2024-25-topps-chrome-uefa-club-competitions-soccer-7.html",
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-value",
       "seller": "Hobby Card Shop",
       "url": "https://www.hobbycardshop.com/products/2024-2025-topps-chrome-uefa-club-competitions-soccer-blaster-box",
@@ -1403,7 +1396,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-chrome-uefa-value",
       "seller": "Sweets and Geeks",
       "url": "https://www.sweetsandgeeks.com/products/2024-25-topps-chrome-uefa-club-competitions-soccer-blaster-box",
@@ -1424,7 +1417,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-hobby-box",
@@ -1445,7 +1438,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-soccer-hobby-box",
@@ -1466,7 +1459,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/11608",
@@ -1487,7 +1480,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2024-25-topps-uefa-club-competitions-merlin-chrome-soccer-hobby-box",
@@ -1508,7 +1501,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-blaster-box",
@@ -1529,7 +1522,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2024-25-topps-uefa-club-competitions-merlin-chrome-soccer-blaster-box-pre-order",
@@ -1550,7 +1543,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-cards-blaster-box",
@@ -1570,7 +1563,7 @@
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-merlin-uefa-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2024-25-topps-chrome-merlin-uefa-club-competitions-soccer-7-pack-blaster-box",
@@ -1584,13 +1577,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=16b25712-d089-4639-b26c-4ee34a55b8e7",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=b841f6a1-1719-4e2c-a062-c36330a44e9b",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2024-25-uefa-flagship-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2024-25-topps-dynasty-uefa-club-competitions-soccer-hobby-box",
@@ -1611,7 +1604,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-chrome-2026-premier-league-soccer-hobby-box",
@@ -1632,7 +1625,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Burbank Sportscards",
       "url": "https://burbankcards.com/products/2026-topps-chrome-premier-league-soccer-hobby-box",
@@ -1646,7 +1639,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2026-topps-chrome-premier-league-epl-soccer-hobby-box",
@@ -1667,7 +1660,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2026-topps-chrome-premier-league-soccer-hobby-box",
@@ -1688,7 +1681,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2026-topps-chrome-premier-league-soccer-hobby-box",
@@ -1709,7 +1702,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-premier-league-cards-hanger-box",
@@ -1730,7 +1723,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-premier-league-cards-tin",
@@ -1751,7 +1744,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-sapphire",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2026-topps-chrome-premier-league-soccer-sapphire-edition-box",
@@ -1772,7 +1765,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2026-topps-chrome-premier-league-epl-soccer-blaster-box",
@@ -1793,7 +1786,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2026-topps-chrome-premier-league-soccer-blaster-box",
@@ -1814,7 +1807,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2026-topps-chrome-premier-league-soccer-blaster-box",
@@ -1828,7 +1821,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2025-26-topps-chrome-english-premier-league-soccer-blaster-box",
@@ -1849,7 +1842,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-premier-league-cards-hanger-box",
@@ -1870,7 +1863,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-premier-league-cards-tin",
@@ -1891,7 +1884,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-premier-league-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-premier-league-cards-value-box",
@@ -1912,7 +1905,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-hobby-box",
@@ -1933,7 +1926,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Hobby Card Shop",
       "url": "https://www.hobbycardshop.com/products/2025-2026-topps-chrome-uefa-club-competitions-soccer-hobby-box",
@@ -1954,7 +1947,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-hobby-box",
@@ -1968,7 +1961,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-uefa-club-competitions-cards-hanger-box",
@@ -1989,7 +1982,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-hobby-box-1",
@@ -2003,13 +1996,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=612925d2-6517-444a-860c-b25b9ad21b00",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=848ed2f4-e8c8-4dc2-833c-d04cb7f5736c",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-mega-box",
@@ -2030,7 +2023,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-jumbo-box",
@@ -2051,7 +2044,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-mega-box",
@@ -2072,7 +2065,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-mega",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-uefa-club-competitions-cards-hanger-box",
@@ -2093,7 +2086,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-blaster-box",
@@ -2114,7 +2107,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Burbank Sportscards",
       "url": "https://burbankcards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-blaster-box",
@@ -2128,7 +2121,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-chrome-soccer-blaster-box",
@@ -2142,7 +2135,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-blaster-box",
@@ -2163,7 +2156,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-chrome-uefa-club-competitions-cards-hanger-box",
@@ -2184,7 +2177,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-chrome-uefa-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-chrome-uefa-club-competitions-soccer-blaster-box",
@@ -2205,7 +2198,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-finest-2025-26-uefa-club-competitions-soccer-hobby-box",
@@ -2226,7 +2219,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2025-26-topps-uefa-club-competitions-finest-soccer-hobby-box",
@@ -2247,7 +2240,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-finest-soccer-hobby-box",
@@ -2261,13 +2254,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=5b912442-be5e-4310-a8a5-c18cac463365",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=459c65f2-f1d1-41d4-be86-96e4cbf46708",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-finest-uefa-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-finest-soccer-hobby-box-1",
@@ -2281,13 +2274,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=d083d600-0c4f-487f-9373-9003ad42cd0f",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=16c8a198-a275-43cc-88ae-850b9dd40e3d",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-merlin-2025-26-english-premier-league-soccer-hobby-box",
@@ -2308,7 +2301,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "BlackTie Breaks",
       "url": "https://blacktiebreaks.com/products/202-26-topps-merlin-ucc-soccer-hobby-trading-cards",
@@ -2322,7 +2315,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Burbank Sportscards",
       "url": "https://burbankcards.com/products/2025-26-topps-merlin-english-premier-league-soccer-hobby-box",
@@ -2336,7 +2329,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Collect Binghamton",
       "url": "https://www.collectbinghamton.com/products/2025-26-topps-merlin-premier-league-soccer-hobby-box",
@@ -2357,7 +2350,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2025-26-topps-merlin-english-premier-league-soccer-hobby-box",
@@ -2378,7 +2371,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-merlin-premier-league-epl-soccer-hobby-box",
@@ -2399,7 +2392,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Midwest Cards",
       "url": "https://www.midwestcards.com/soccer-cards/2025-26-topps-uefa-club-competitions-merlin-chrome-soccer-hobby-box/",
@@ -2420,7 +2413,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/collections/all-soccer-items/products/2026-topps-merlin-premier-league-soccer-hobby-box",
@@ -2441,7 +2434,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2026-topps-merlin-premier-league-soccer-hobby-box",
@@ -2462,7 +2455,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-hobby",
       "seller": "World Champion Sports Cards",
       "url": "https://www.worldchampionsportscards.org/products/2025-26-topps-merlin-premier-league-epl-soccer-hobby-box",
@@ -2483,7 +2476,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-merlin-2025-26-english-premier-league-soccer-blaster-box",
@@ -2504,7 +2497,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2026-topps-merlin-premier-league-soccer-blaster-box",
@@ -2525,7 +2518,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-merlin-premier-league-soccer-blaster-box",
@@ -2546,7 +2539,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2025-26-topps-merlin-english-premier-league-soccer-blaster-box",
@@ -2567,7 +2560,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-merlin-premier-league-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-topps-merlin-premier-league-cards-value-blaster-box",
@@ -2587,7 +2580,7 @@
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-uefa-club-competitions-2025-26-soccer-hanger-box",
@@ -2608,7 +2601,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-uefa-club-competitions-2025-26-soccer-hobby-box",
@@ -2629,7 +2622,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2025-2026-uefa-champions-league-flagship-soccer-easter-tin",
@@ -2650,7 +2643,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-uefa-club-competitions-soccer-hanger-box",
@@ -2671,7 +2664,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-soccer-hanger-box",
@@ -2692,7 +2685,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2025-26-topps-uefa-club-competitions-soccer-tin",
@@ -2713,7 +2706,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-uefa-club-competitions-flagship-cards-hanger-box",
@@ -2734,7 +2727,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-flagship-cards-hanger-box",
@@ -2755,7 +2748,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-toppsuefa-club-competitions-spring-tin",
@@ -2769,13 +2762,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=01149a98-569f-47e3-8511-013444c07c74",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=a3d5f04e-dda9-432f-856a-8fd3c787e022",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/2025-26-topps-uefa-flagship-club-competitions-soccer-blaster-box",
@@ -2796,7 +2789,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-uefa-club-competitions-2025-26-soccer-hanger-box",
@@ -2817,7 +2810,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Hobby Card Shop",
       "url": "https://www.hobbycardshop.com/products/2025-2026-topps-uefa-club-competitions-soccer-blaster-box",
@@ -2831,7 +2824,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2025-2026-uefa-champions-league-flagship-soccer-easter-tin",
@@ -2852,7 +2845,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-uefa-club-competitions-soccer-blaster-box",
@@ -2873,7 +2866,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "LA Sports Cards",
       "url": "https://lasportscards.com/products/2025-26-topps-uefa-club-competitions-soccer-hanger-box",
@@ -2894,7 +2887,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2025-26-topps-uefa-club-competitions-soccer-hanger-box",
@@ -2915,7 +2908,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2025-26-topps-uefa-club-competitions-soccer-tin",
@@ -2936,7 +2929,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2025-26-topps-uefa-club-competitions-flagship-cards-hanger-box",
@@ -2957,7 +2950,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-flagship-cards-hanger-box",
@@ -2978,7 +2971,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-soccer-7-pack-blaster-box",
@@ -2992,13 +2985,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=e538c0d2-0203-4296-9922-e8d410153ff5",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=cd08dc00-51d9-44aa-88ce-f285642242b5",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-topps-uefa-club-competitions-soccer-value-blaster-box",
@@ -3019,7 +3012,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2025-26-toppsuefa-club-competitions-spring-tin",
@@ -3033,13 +3026,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=43e2b4b1-773d-4bc4-a182-d134245f4929",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=7bb32a47-2ad5-4047-85e7-e3c11d157da7",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2025-26-uefa-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/topps-2025-26-topps-uefa-club-competitions-soccer-value-blaster-box",
@@ -3053,13 +3046,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=1b8e4744-4b02-4b83-b795-d4cdf729ef73",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=59a1d37d-b1dd-4064-9899-c18006c15803",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/acs-sealed-5055307085220",
@@ -3080,7 +3073,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Giant Sports Cards",
       "url": "https://giantsportscards.com/products/2026-27-topps-premier-league-soccer-hobby-box",
@@ -3101,7 +3094,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2026-27-topps-epl-soccer-hobby-box-pre-order",
@@ -3122,7 +3115,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-golden-boot-tin",
@@ -3143,7 +3136,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-hobby-box",
@@ -3163,7 +3156,7 @@
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-super-tin",
@@ -3184,7 +3177,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-hobby",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2026-27-topps-premier-league-soccer-hobby-box",
@@ -3198,13 +3191,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=29f6d286-3347-479e-ae11-cbe6434fd563",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=3f7ab704-fae9-4aee-bc0f-f4e57307c0c7",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Aloha Card Shop",
       "url": "https://www.alohacardshop.com/products/topps-premier-league-2026-27-english-soccer-blaster-box",
@@ -3225,7 +3218,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Jawbreakers",
       "url": "https://jawbreakers.cards/products/2026-2027-topps-flagship-premier-league-blaster-box",
@@ -3246,7 +3239,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Monmouth Sports Cards",
       "url": "https://monmouthcards.com/products/2026-27-topps-premier-league-flagship-blaster",
@@ -3267,7 +3260,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "Skybox Collectibles",
       "url": "https://skyboxct.com/products/2026-27-topps-epl-soccer-blaster-box-pre-order",
@@ -3281,7 +3274,7 @@
       "source_kind": "discovered"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-golden-boot-tin",
@@ -3302,7 +3295,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-super-tin",
@@ -3323,7 +3316,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "SoccerCards.ca",
       "url": "https://buysoccercardsonline.com/products/2026-27-topps-premier-league-flagship-cards-value-blaster",
@@ -3344,7 +3337,7 @@
       "cost_per_pack_basis": "item_price_shipping_tbd"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2026-27-topps-english-premier-league-soccer-value-box",
@@ -3358,13 +3351,13 @@
       "source_kind": "discovered",
       "title": "VSM Sports Card Outlet",
       "availability": "IN_STOCK",
-      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=a0261226-128d-4ef2-87f3-b10ad4981682",
+      "final_url": "https://ceea5b-7e.myshopify.com/?shpxid=d4e6c06a-049a-4e17-9c7e-7195cf37e46a",
       "http_status": 200,
       "parser": "html_structured",
       "shipping_status": "TBD"
     },
     {
-      "checked_at": "2026-12-19T12:01:43.422740+00:00",
+      "checked_at": "2026-12-19T17:02:14.569227+00:00",
       "product_id": "2026-27-premier-league-flagship-value",
       "seller": "VSM Sports Card Outlet",
       "url": "https://www.vsmsportscardoutlet.com/products/2026-27-topps-english-premier-league-soccer-value-box-1",
