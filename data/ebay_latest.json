@@ -329,7 +329,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 2,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       }
     },
     "2023-24-deco-uefa-box": {
@@ -607,7 +607,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 12,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     },
     "2024-25-merlin-uefa-hobby": {
@@ -771,7 +771,7 @@
         "updated_at": "2026-12-18T09:36:25.733989+00:00",
         "listing_count": 10,
         "stale": true,
-        "freshness_days": 1.49
+        "freshness_days": 1.6
       }
     },
     "2024-25-chrome-uefa-hobby": {
@@ -1219,7 +1219,7 @@
         "updated_at": "2026-12-19T12:04:40.713974+00:00",
         "listing_count": 11,
         "stale": false,
-        "freshness_days": 0.38
+        "freshness_days": 0.5
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -1360,7 +1360,7 @@
         "updated_at": "2026-12-19T17:06:42.638063+00:00",
         "listing_count": 6,
         "stale": false,
-        "freshness_days": 0.18
+        "freshness_days": 0.29
       }
     },
     "2024-25-inception-uefa-hobby": {
@@ -2631,7 +2631,7 @@
         "basis": "ebaysoldlistingsapi_active",
         "floor": 36.99,
         "snapshot_date": "2026-12-19",
-        "updated_at": "2026-12-19T21:18:58.913677+00:00",
+        "updated_at": "2026-12-19T23:58:58.501842+00:00",
         "listing_count": 15,
         "stale": false,
         "freshness_days": 0.0
@@ -3769,7 +3769,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 18,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -3834,7 +3834,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 7,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     },
     "2025-26-chrome-uefa-mega": {
@@ -3960,7 +3960,7 @@
         "updated_at": "2026-12-18T09:36:25.733989+00:00",
         "listing_count": 27,
         "stale": true,
-        "freshness_days": 1.49
+        "freshness_days": 1.6
       }
     },
     "2025-26-chrome-uefa-jumbo": {
@@ -5589,7 +5589,7 @@
         "updated_at": "2026-12-19T12:04:40.713974+00:00",
         "listing_count": 21,
         "stale": false,
-        "freshness_days": 0.38
+        "freshness_days": 0.5
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -6770,7 +6770,7 @@
         "updated_at": "2026-12-19T17:06:42.638063+00:00",
         "listing_count": 15,
         "stale": false,
-        "freshness_days": 0.18
+        "freshness_days": 0.29
       }
     },
     "2025-26-uefa-flagship-hobby": {
@@ -6954,7 +6954,7 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"Chrome\" \"Premier League\" \"Blaster\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Chrome%22+%22Premier+League%22+%22Blaster%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 14,
+      "candidate_count": 11,
       "best": {
         "title": "2026 Topps Chrome Premier League Soccer Blaster Box Factory Sealed",
         "url": "https://www.ebay.com/itm/920225976078?nordt=true",
@@ -7007,8 +7007,8 @@
         "basis": "ebaysoldlistingsapi_active",
         "floor": 36.99,
         "snapshot_date": "2026-12-19",
-        "updated_at": "2026-12-19T21:18:58.913677+00:00",
-        "listing_count": 14,
+        "updated_at": "2026-12-19T23:58:58.501842+00:00",
+        "listing_count": 11,
         "stale": false,
         "freshness_days": 0.0
       }
@@ -7486,7 +7486,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 8,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -7551,7 +7551,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 3,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     },
     "2026-27-premier-league-flagship-value": {
@@ -7715,7 +7715,7 @@
         "updated_at": "2026-12-18T09:36:25.733989+00:00",
         "listing_count": 17,
         "stale": true,
-        "freshness_days": 1.49
+        "freshness_days": 1.6
       }
     },
     "one-piece-op-01": {
@@ -7778,7 +7778,7 @@
         "updated_at": "2026-12-19T12:04:40.713974+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.38
+        "freshness_days": 0.5
       }
     },
     "one-piece-op-02": {
@@ -7841,7 +7841,7 @@
         "updated_at": "2026-12-19T17:06:42.638063+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.18
+        "freshness_days": 0.29
       }
     },
     "one-piece-op-03": {
@@ -7964,7 +7964,7 @@
         "basis": "ebaysoldlistingsapi_active",
         "floor": 449.99,
         "snapshot_date": "2026-12-19",
-        "updated_at": "2026-12-19T21:18:58.913677+00:00",
+        "updated_at": "2026-12-19T23:58:58.501842+00:00",
         "listing_count": 21,
         "stale": false,
         "freshness_days": 0.0
@@ -8030,7 +8030,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 30,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       }
     },
     "one-piece-op-06": {
@@ -8093,7 +8093,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 24,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     },
     "one-piece-op-07": {
@@ -8219,7 +8219,7 @@
         "updated_at": "2026-12-18T09:36:25.733989+00:00",
         "listing_count": 27,
         "stale": true,
-        "freshness_days": 1.49
+        "freshness_days": 1.6
       }
     },
     "one-piece-op-09": {
@@ -8282,7 +8282,7 @@
         "updated_at": "2026-12-19T12:04:40.713974+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.38
+        "freshness_days": 0.5
       }
     },
     "one-piece-op-10": {
@@ -8345,7 +8345,7 @@
         "updated_at": "2026-12-19T17:06:42.638063+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.18
+        "freshness_days": 0.29
       }
     },
     "one-piece-op-11": {
@@ -8468,7 +8468,7 @@
         "basis": "ebaysoldlistingsapi_active",
         "floor": 250.0,
         "snapshot_date": "2026-12-19",
-        "updated_at": "2026-12-19T21:18:58.913677+00:00",
+        "updated_at": "2026-12-19T23:58:58.501842+00:00",
         "listing_count": 30,
         "stale": false,
         "freshness_days": 0.0
@@ -8534,7 +8534,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 30,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       }
     },
     "one-piece-op-14": {
@@ -8597,7 +8597,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     },
     "one-piece-op-15": {
@@ -8786,7 +8786,7 @@
         "updated_at": "2026-12-19T12:04:40.713974+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.38
+        "freshness_days": 0.5
       }
     },
     "one-piece-eb-01": {
@@ -8849,7 +8849,7 @@
         "updated_at": "2026-12-19T17:06:42.638063+00:00",
         "listing_count": 21,
         "stale": false,
-        "freshness_days": 0.18
+        "freshness_days": 0.29
       }
     },
     "one-piece-eb-02": {
@@ -8921,19 +8921,19 @@
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22EB-03%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
       "candidate_count": 30,
       "best": {
-        "title": "One Piece English TCG Extra Booster Heroines Edition Box EB03 Sealed Ships Free",
-        "url": "https://www.ebay.com/itm/147721946199?nordt=true",
-        "item_price": 255.0,
+        "title": "One Piece English TCG Extra Booster Heroines Edition Box EB03 Factory Sealed",
+        "url": "https://www.ebay.com/itm/206778433518?nordt=true",
+        "item_price": 249.95,
         "shipping": 0.0,
-        "delivered_price": 255.0,
-        "comparison_price": 255.0,
+        "delivered_price": 249.95,
+        "comparison_price": 249.95,
         "shipping_known": true,
         "shipping_text": "FREE",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "theyassawygroup",
-        "listing_id": "147721946199",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/ZE0AAeSw1DhrGfwB/s-l1600.jpg"
+        "seller": "kiabones",
+        "listing_id": "206778433518",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/w6gAAeSwaBZrJdxh/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -8970,9 +8970,9 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 255.0,
+        "floor": 249.95,
         "snapshot_date": "2026-12-19",
-        "updated_at": "2026-12-19T21:18:58.913677+00:00",
+        "updated_at": "2026-12-19T23:58:58.501842+00:00",
         "listing_count": 30,
         "stale": false,
         "freshness_days": 0.0
@@ -9038,7 +9038,7 @@
         "updated_at": "2026-12-18T00:35:22.590536+00:00",
         "listing_count": 30,
         "stale": true,
-        "freshness_days": 1.86
+        "freshness_days": 1.97
       }
     },
     "one-piece-prb-02": {
@@ -9101,7 +9101,7 @@
         "updated_at": "2026-12-19T05:11:46.566173+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.67
+        "freshness_days": 0.78
       }
     }
   }
