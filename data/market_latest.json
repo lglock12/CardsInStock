@@ -275,7 +275,7 @@
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222023-24%22+%22Topps%22+%22Finest%22+%22UEFA%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
       "candidate_count": 2,
       "best": {
-        "title": "2023-24 Topps Finest UEFA Club Competitions Hobby Box Factory Sealed 2 Autos Hot",
+        "title": "2023-24 Topps Finest UEFA Club Competitions Hobby Box Sealed 2 Autos Yamal RC",
         "url": "https://www.ebay.com/itm/307301847326?nordt=true",
         "item_price": 995.0,
         "shipping": 13.95,
@@ -325,11 +325,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 1008.95,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
         "listing_count": 2,
-        "stale": true,
-        "freshness_days": 1.97
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "2023-24-deco-uefa-box": {
@@ -670,7 +670,7 @@
         "updated_at": "2026-12-23T06:01:27.558063+00:00",
         "listing_count": 16,
         "stale": false,
-        "freshness_days": 0.61
+        "freshness_days": 0.81
       }
     },
     "2024-25-merlin-uefa-delight": {
@@ -1219,7 +1219,7 @@
         "updated_at": "2026-12-23T13:48:30.606598+00:00",
         "listing_count": 11,
         "stale": false,
-        "freshness_days": 0.29
+        "freshness_days": 0.49
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -1359,8 +1359,8 @@
         "snapshot_date": "2026-12-22",
         "updated_at": "2026-12-22T16:48:56.857328+00:00",
         "listing_count": 5,
-        "stale": false,
-        "freshness_days": 1.16
+        "stale": true,
+        "freshness_days": 1.36
       }
     },
     "2024-25-inception-uefa-hobby": {
@@ -1587,7 +1587,7 @@
         "updated_at": "2026-12-23T20:43:47.292146+00:00",
         "listing_count": 5,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.2
       }
     },
     "2025-26-merlin-premier-league-value": {
@@ -2634,7 +2634,7 @@
         "updated_at": "2026-12-22T23:06:59.410061+00:00",
         "listing_count": 14,
         "stale": false,
-        "freshness_days": 0.9
+        "freshness_days": 1.1
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -2643,16 +2643,16 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"Merlin\" \"Premier League\" \"Hobby\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Merlin%22+%22Premier+League%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 18,
+      "candidate_count": 17,
       "best": {
         "title": "2026 Topps Merlin English Premier League Soccer Hobby Box",
         "url": "https://www.ebay.com/itm/840224333460?nordt=true",
         "item_price": 240.0,
-        "shipping": 8.55,
-        "delivered_price": 248.55,
-        "comparison_price": 248.55,
+        "shipping": 6.9,
+        "delivered_price": 246.9,
+        "comparison_price": 246.9,
         "shipping_known": true,
-        "shipping_text": "$8.55",
+        "shipping_text": "$6.90",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "crippenrippencade",
@@ -3764,12 +3764,12 @@
       },
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 248.55,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
-        "listing_count": 18,
-        "stale": true,
-        "freshness_days": 1.97
+        "floor": 246.9,
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
+        "listing_count": 17,
+        "stale": false,
+        "freshness_days": 0.0
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -3897,7 +3897,7 @@
         "updated_at": "2026-12-23T06:01:27.558063+00:00",
         "listing_count": 17,
         "stale": false,
-        "freshness_days": 0.61
+        "freshness_days": 0.81
       }
     },
     "2025-26-chrome-uefa-hobby": {
@@ -5589,7 +5589,7 @@
         "updated_at": "2026-12-23T13:48:30.606598+00:00",
         "listing_count": 22,
         "stale": false,
-        "freshness_days": 0.29
+        "freshness_days": 0.49
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -6769,8 +6769,8 @@
         "snapshot_date": "2026-12-22",
         "updated_at": "2026-12-22T16:48:56.857328+00:00",
         "listing_count": 16,
-        "stale": false,
-        "freshness_days": 1.16
+        "stale": true,
+        "freshness_days": 1.36
       }
     },
     "2025-26-uefa-flagship-hobby": {
@@ -6833,7 +6833,7 @@
         "updated_at": "2026-12-23T20:43:47.292146+00:00",
         "listing_count": 9,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.2
       }
     },
     "2025-26-premier-league-flagship-full-box": {
@@ -7010,7 +7010,7 @@
         "updated_at": "2026-12-22T23:06:59.410061+00:00",
         "listing_count": 11,
         "stale": false,
-        "freshness_days": 0.9
+        "freshness_days": 1.1
       }
     },
     "2025-26-chrome-premier-league-tin": {
@@ -7057,19 +7057,19 @@
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Chrome%22+%22Premier+League%22+%22Hobby%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
       "candidate_count": 8,
       "best": {
-        "title": "2025/26 TOPPS CHROME PREMIER LEAGUE EPL SOCCER HOBBY BOX",
-        "url": "https://www.ebay.com/itm/336942099424?nordt=true",
-        "item_price": 360.95,
+        "title": "2025/26 TOPPS CHROME PREMIER LEAGUE EPL SOCCER HOBBY BOX - SEALED - 1 AUTO PER",
+        "url": "https://www.ebay.com/itm/407446528462?nordt=true",
+        "item_price": 359.0,
         "shipping": 0.0,
-        "delivered_price": 360.95,
-        "comparison_price": 360.95,
+        "delivered_price": 359.0,
+        "comparison_price": 359.0,
         "shipping_known": true,
         "shipping_text": "FREE",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "dacardworld",
-        "listing_id": "336942099424",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/xeYAAeSwQ9prH~ZZ/s-l1600.jpg"
+        "seller": "codycarlton",
+        "listing_id": "407446528462",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/8q8AAeSwcxNrKEYd/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -7481,12 +7481,12 @@
       },
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 360.95,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
+        "floor": 359.0,
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
         "listing_count": 8,
-        "stale": true,
-        "freshness_days": 1.97
+        "stale": false,
+        "freshness_days": 0.0
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -7614,7 +7614,7 @@
         "updated_at": "2026-12-23T06:01:27.558063+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.61
+        "freshness_days": 0.81
       }
     },
     "2026-27-premier-league-flagship-mega": {
@@ -7778,7 +7778,7 @@
         "updated_at": "2026-12-23T13:48:30.606598+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.29
+        "freshness_days": 0.49
       }
     },
     "one-piece-op-02": {
@@ -7840,8 +7840,8 @@
         "snapshot_date": "2026-12-22",
         "updated_at": "2026-12-22T16:48:56.857328+00:00",
         "listing_count": 30,
-        "stale": false,
-        "freshness_days": 1.16
+        "stale": true,
+        "freshness_days": 1.36
       }
     },
     "one-piece-op-03": {
@@ -7904,7 +7904,7 @@
         "updated_at": "2026-12-23T20:43:47.292146+00:00",
         "listing_count": 29,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.2
       }
     },
     "one-piece-op-04": {
@@ -7967,7 +7967,7 @@
         "updated_at": "2026-12-22T23:06:59.410061+00:00",
         "listing_count": 21,
         "stale": false,
-        "freshness_days": 0.9
+        "freshness_days": 1.1
       }
     },
     "one-piece-op-05": {
@@ -7976,19 +7976,19 @@
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22OP-05%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
       "candidate_count": 30,
       "best": {
-        "title": "One Piece Card Game - OP-05 Awakening New Era - ENGLISH Bandai Booster Box 24pk",
-        "url": "https://www.ebay.com/itm/820481786444?nordt=true",
-        "item_price": 839.0,
-        "shipping": 7.31,
-        "delivered_price": 846.31,
-        "comparison_price": 846.31,
+        "title": "Bandai One Piece Card Game Awakening of the New Era OP-05 English Booster Box",
+        "url": "https://www.ebay.com/itm/820494562636?nordt=true",
+        "item_price": 875.0,
+        "shipping": 0.0,
+        "delivered_price": 875.0,
+        "comparison_price": 875.0,
         "shipping_known": true,
-        "shipping_text": "$7.31",
+        "shipping_text": "FREE",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "sj_comics",
-        "listing_id": "820481786444",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/dfoAAeSw0I1rIFrQ/s-l1600.jpg"
+        "seller": "mirine-82",
+        "listing_id": "820494562636",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/Z2IAAeSwC-xrJGtU/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -8025,12 +8025,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 846.31,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
+        "floor": 875.0,
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
         "listing_count": 30,
-        "stale": true,
-        "freshness_days": 1.97
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-06": {
@@ -8156,7 +8156,7 @@
         "updated_at": "2026-12-23T06:01:27.558063+00:00",
         "listing_count": 19,
         "stale": false,
-        "freshness_days": 0.61
+        "freshness_days": 0.81
       }
     },
     "one-piece-op-08": {
@@ -8282,7 +8282,7 @@
         "updated_at": "2026-12-23T13:48:30.606598+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.29
+        "freshness_days": 0.49
       }
     },
     "one-piece-op-10": {
@@ -8344,8 +8344,8 @@
         "snapshot_date": "2026-12-22",
         "updated_at": "2026-12-22T16:48:56.857328+00:00",
         "listing_count": 30,
-        "stale": false,
-        "freshness_days": 1.16
+        "stale": true,
+        "freshness_days": 1.36
       }
     },
     "one-piece-op-11": {
@@ -8408,7 +8408,7 @@
         "updated_at": "2026-12-23T20:43:47.292146+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.2
       }
     },
     "one-piece-op-12": {
@@ -8471,7 +8471,7 @@
         "updated_at": "2026-12-22T23:06:59.410061+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.9
+        "freshness_days": 1.1
       }
     },
     "one-piece-op-13": {
@@ -8482,10 +8482,10 @@
       "best": {
         "title": "One Piece Card Game Inherited Will OP-13 Booster Box 24 Packs Anime Trading",
         "url": "https://www.ebay.com/itm/860090978187?nordt=true",
-        "item_price": 326.99,
+        "item_price": 348.79,
         "shipping": 0.0,
-        "delivered_price": 326.99,
-        "comparison_price": 326.99,
+        "delivered_price": 348.79,
+        "comparison_price": 348.79,
         "shipping_known": true,
         "shipping_text": "FREE",
         "market_state": "ACTIVE_BIN_API",
@@ -8529,12 +8529,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 326.99,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
+        "floor": 348.79,
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
         "listing_count": 30,
-        "stale": true,
-        "freshness_days": 1.97
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-14": {
@@ -8786,7 +8786,7 @@
         "updated_at": "2026-12-23T13:48:30.606598+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.29
+        "freshness_days": 0.49
       }
     },
     "one-piece-eb-01": {
@@ -8848,8 +8848,8 @@
         "snapshot_date": "2026-12-22",
         "updated_at": "2026-12-22T16:48:56.857328+00:00",
         "listing_count": 21,
-        "stale": false,
-        "freshness_days": 1.16
+        "stale": true,
+        "freshness_days": 1.36
       }
     },
     "one-piece-eb-02": {
@@ -8912,7 +8912,7 @@
         "updated_at": "2026-12-23T20:43:47.292146+00:00",
         "listing_count": 28,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.2
       }
     },
     "one-piece-eb-03": {
@@ -8975,23 +8975,23 @@
         "updated_at": "2026-12-22T23:06:59.410061+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.9
+        "freshness_days": 1.1
       }
     },
     "one-piece-prb-01": {
       "status": "VERIFIED",
       "query": "\"PRB-01\" \"One Piece\" \"Booster Box\" -Japanese -Japan -JP -case -\"starter deck\" -\"double pack\" -\"sleeved booster\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22PRB-01%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 30,
+      "candidate_count": 27,
       "best": {
         "title": "One Piece TCG (PRB-01)  The Best ENGLISH SEALED Booster Box",
         "url": "https://www.ebay.com/itm/960274319430?nordt=true",
         "item_price": 750.0,
-        "shipping": 7.28,
-        "delivered_price": 757.28,
-        "comparison_price": 757.28,
+        "shipping": 10.42,
+        "delivered_price": 760.42,
+        "comparison_price": 760.42,
         "shipping_known": true,
-        "shipping_text": "$7.28",
+        "shipping_text": "$10.42",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "pizot0",
@@ -9033,12 +9033,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 757.28,
-        "snapshot_date": "2026-12-18",
-        "updated_at": "2026-12-18T00:35:22.590536+00:00",
-        "listing_count": 30,
-        "stale": true,
-        "freshness_days": 1.97
+        "floor": 760.42,
+        "snapshot_date": "2026-12-24",
+        "updated_at": "2026-12-24T01:31:37.879452+00:00",
+        "listing_count": 27,
+        "stale": false,
+        "freshness_days": 0.0
       }
     },
     "one-piece-prb-02": {
