@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:29:27.462787+00:00",
+  "generated_at": "2026-12-29T07:06:54.993599+00:00",
   "source": "ebaysoldlistingsapi.com",
   "products": {
     "2023-24-finest-uefa-hobby": {
@@ -236,13 +236,13 @@
             "p75": null
           },
           "90": {
-            "count": 7,
-            "median": 39.95,
-            "median_delivered": 41.77,
+            "count": 6,
+            "median": 42.77,
+            "median_delivered": 43.68,
             "low": 34.95,
             "high": 449.95,
-            "p25": 38.5,
-            "p75": 47.77
+            "p25": 39.23,
+            "p75": 48.86
           },
           "180": {
             "count": 39,
@@ -264,8 +264,8 @@
           }
         },
         "prior_31_90": {
-          "count": 7,
-          "median": 39.95,
+          "count": 6,
+          "median": 42.77,
           "low": 34.95,
           "high": 449.95
         },
@@ -3125,13 +3125,13 @@
             "p75": null
           },
           "90": {
-            "count": 6,
-            "median": 44.47,
-            "median_delivered": 49.92,
-            "low": 39.99,
+            "count": 4,
+            "median": 47.45,
+            "median_delivered": 51.05,
+            "low": 43.99,
             "high": 59.99,
-            "p25": 42.5,
-            "p75": 48.7
+            "p25": 44.71,
+            "p75": 52.46
           },
           "180": {
             "count": 54,
@@ -3153,9 +3153,9 @@
           }
         },
         "prior_31_90": {
-          "count": 6,
-          "median": 44.47,
-          "low": 39.99,
+          "count": 4,
+          "median": 47.45,
+          "low": 43.99,
           "high": 59.99
         },
         "recent_sales": [
@@ -3574,13 +3574,13 @@
             "p75": null
           },
           "90": {
-            "count": 7,
-            "median": 99.99,
-            "median_delivered": 105.98,
+            "count": 6,
+            "median": 112.5,
+            "median_delivered": 114.97,
             "low": 84.99,
             "high": 139.99,
-            "p25": 95.0,
-            "p75": 127.47
+            "p25": 92.5,
+            "p75": 128.71
           },
           "180": {
             "count": 76,
@@ -3602,8 +3602,8 @@
           }
         },
         "prior_31_90": {
-          "count": 7,
-          "median": 99.99,
+          "count": 6,
+          "median": 112.5,
           "low": 84.99,
           "high": 139.99
         },
@@ -4023,13 +4023,13 @@
             "p75": null
           },
           "90": {
-            "count": 5,
-            "median": 316.98,
-            "median_delivered": 367.25,
-            "low": 295.0,
+            "count": 3,
+            "median": 317.68,
+            "median_delivered": 367.74,
+            "low": 316.98,
             "high": 386.95,
-            "p25": 309.95,
-            "p75": 317.68
+            "p25": 317.33,
+            "p75": 352.31
           },
           "180": {
             "count": 121,
@@ -4051,9 +4051,9 @@
           }
         },
         "prior_31_90": {
-          "count": 5,
-          "median": 316.98,
-          "low": 295.0,
+          "count": 3,
+          "median": 317.68,
+          "low": 316.98,
           "high": 386.95
         },
         "recent_sales": [
@@ -4921,13 +4921,13 @@
             "p75": null
           },
           "90": {
-            "count": 4,
-            "median": 32.48,
-            "median_delivered": 34.48,
-            "low": 28.0,
+            "count": 3,
+            "median": 34.95,
+            "median_delivered": 34.95,
+            "low": 30.0,
             "high": 39.99,
-            "p25": 29.5,
-            "p75": 36.21
+            "p25": 32.48,
+            "p75": 37.47
           },
           "180": {
             "count": 83,
@@ -4949,9 +4949,9 @@
           }
         },
         "prior_31_90": {
-          "count": 4,
-          "median": 32.48,
-          "low": 28.0,
+          "count": 3,
+          "median": 34.95,
+          "low": 30.0,
           "high": 39.99
         },
         "recent_sales": [
@@ -6215,13 +6215,13 @@
             "p75": null
           },
           "90": {
-            "count": 18,
-            "median": 22.11,
+            "count": 17,
+            "median": 21.72,
             "median_delivered": 30.2,
             "low": 16.0,
             "high": 37.14,
-            "p25": 20.14,
-            "p75": 29.68
+            "p25": 20.02,
+            "p75": 28.88
           },
           "180": {
             "count": 27,
@@ -6243,8 +6243,8 @@
           }
         },
         "prior_31_90": {
-          "count": 18,
-          "median": 22.11,
+          "count": 17,
+          "median": 21.72,
           "low": 16.0,
           "high": 37.14
         },
@@ -6664,12 +6664,12 @@
             "p75": null
           },
           "90": {
-            "count": 21,
+            "count": 17,
             "median": 279.99,
-            "median_delivered": 290.1,
-            "low": 253.33,
+            "median_delivered": 289.99,
+            "low": 260.0,
             "high": 336.64,
-            "p25": 270.0,
+            "p25": 275.0,
             "p75": 289.95
           },
           "180": {
@@ -6692,9 +6692,9 @@
           }
         },
         "prior_31_90": {
-          "count": 21,
+          "count": 17,
           "median": 279.99,
-          "low": 253.33,
+          "low": 260.0,
           "high": 336.64
         },
         "recent_sales": [
@@ -7113,12 +7113,12 @@
             "p75": null
           },
           "90": {
-            "count": 4,
-            "median": 2799.5,
-            "median_delivered": 2805.35,
-            "low": 1175.0,
+            "count": 3,
+            "median": 4200.0,
+            "median_delivered": 4200.0,
+            "low": 1399.0,
             "high": 4200.0,
-            "p25": 1343.0,
+            "p25": 2799.5,
             "p75": 4200.0
           },
           "180": {
@@ -7141,9 +7141,9 @@
           }
         },
         "prior_31_90": {
-          "count": 4,
-          "median": 2799.5,
-          "low": 1175.0,
+          "count": 3,
+          "median": 4200.0,
+          "low": 1399.0,
           "high": 4200.0
         },
         "recent_sales": [
@@ -7582,13 +7582,13 @@
             "p75": null
           },
           "90": {
-            "count": 1,
-            "median": 385.0,
-            "median_delivered": 392.09,
-            "low": 385.0,
-            "high": 385.0,
-            "p25": 385.0,
-            "p75": 385.0
+            "count": 0,
+            "median": null,
+            "median_delivered": null,
+            "low": null,
+            "high": null,
+            "p25": null,
+            "p75": null
           },
           "180": {
             "count": 43,
@@ -7610,10 +7610,10 @@
           }
         },
         "prior_31_90": {
-          "count": 1,
-          "median": 385.0,
-          "low": 385.0,
-          "high": 385.0
+          "count": 0,
+          "median": null,
+          "low": null,
+          "high": null
         },
         "recent_sales": [
           {
@@ -8051,13 +8051,13 @@
             "p75": null
           },
           "90": {
-            "count": 1,
-            "median": 525.0,
-            "median_delivered": 544.8,
-            "low": 525.0,
-            "high": 525.0,
-            "p25": 525.0,
-            "p75": 525.0
+            "count": 0,
+            "median": null,
+            "median_delivered": null,
+            "low": null,
+            "high": null,
+            "p25": null,
+            "p75": null
           },
           "180": {
             "count": 35,
@@ -8079,10 +8079,10 @@
           }
         },
         "prior_31_90": {
-          "count": 1,
-          "median": 525.0,
-          "low": 525.0,
-          "high": 525.0
+          "count": 0,
+          "median": null,
+          "low": null,
+          "high": null
         },
         "recent_sales": [
           {
@@ -8989,13 +8989,13 @@
             "p75": null
           },
           "90": {
-            "count": 10,
-            "median": 930.0,
-            "median_delivered": 938.62,
+            "count": 9,
+            "median": 950.0,
+            "median_delivered": 957.09,
             "low": 770.0,
             "high": 1150.0,
-            "p25": 902.5,
-            "p75": 1112.49
+            "p25": 900.0,
+            "p75": 1149.99
           },
           "180": {
             "count": 127,
@@ -9017,8 +9017,8 @@
           }
         },
         "prior_31_90": {
-          "count": 10,
-          "median": 930.0,
+          "count": 9,
+          "median": 950.0,
           "low": 770.0,
           "high": 1150.0
         },
@@ -9458,12 +9458,12 @@
             "p75": null
           },
           "90": {
-            "count": 5,
-            "median": 397.77,
-            "median_delivered": 408.27,
-            "low": 355.0,
+            "count": 4,
+            "median": 398.88,
+            "median_delivered": 410.5,
+            "low": 395.0,
             "high": 400.0,
-            "p25": 395.0,
+            "p25": 397.08,
             "p75": 400.0
           },
           "180": {
@@ -9486,9 +9486,9 @@
           }
         },
         "prior_31_90": {
-          "count": 5,
-          "median": 397.77,
-          "low": 355.0,
+          "count": 4,
+          "median": 398.88,
+          "low": 395.0,
           "high": 400.0
         },
         "recent_sales": [
@@ -9927,13 +9927,13 @@
             "p75": null
           },
           "90": {
-            "count": 4,
-            "median": 278.75,
-            "median_delivered": 282.88,
+            "count": 3,
+            "median": 329.99,
+            "median_delivered": 329.99,
             "low": 227.5,
             "high": 330.0,
-            "p25": 227.5,
-            "p75": 329.99
+            "p25": 278.75,
+            "p75": 330.0
           },
           "180": {
             "count": 51,
@@ -9955,8 +9955,8 @@
           }
         },
         "prior_31_90": {
-          "count": 4,
-          "median": 278.75,
+          "count": 3,
+          "median": 329.99,
           "low": 227.5,
           "high": 330.0
         },
@@ -10396,12 +10396,12 @@
             "p75": null
           },
           "90": {
-            "count": 7,
-            "median": 250.0,
-            "median_delivered": 260.15,
+            "count": 6,
+            "median": 255.0,
+            "median_delivered": 263.08,
             "low": 221.0,
             "high": 260.0,
-            "p25": 232.75,
+            "p25": 242.5,
             "p75": 260.0
           },
           "180": {
@@ -10424,8 +10424,8 @@
           }
         },
         "prior_31_90": {
-          "count": 7,
-          "median": 250.0,
+          "count": 6,
+          "median": 255.0,
           "low": 221.0,
           "high": 260.0
         },
@@ -11334,13 +11334,13 @@
             "p75": null
           },
           "90": {
-            "count": 6,
-            "median": 237.5,
-            "median_delivered": 247.65,
+            "count": 4,
+            "median": 230.25,
+            "median_delivered": 238.34,
             "low": 220.0,
-            "high": 279.95,
-            "p25": 227.88,
-            "p75": 247.5
+            "high": 250.0,
+            "p25": 224.12,
+            "p75": 238.75
           },
           "180": {
             "count": 63,
@@ -11362,10 +11362,10 @@
           }
         },
         "prior_31_90": {
-          "count": 6,
-          "median": 237.5,
+          "count": 4,
+          "median": 230.25,
           "low": 220.0,
-          "high": 279.95
+          "high": 250.0
         },
         "recent_sales": [
           {
@@ -11803,13 +11803,13 @@
             "p75": null
           },
           "90": {
-            "count": 1,
-            "median": 524.99,
-            "median_delivered": 524.99,
-            "low": 524.99,
-            "high": 524.99,
-            "p25": 524.99,
-            "p75": 524.99
+            "count": 0,
+            "median": null,
+            "median_delivered": null,
+            "low": null,
+            "high": null,
+            "p25": null,
+            "p75": null
           },
           "180": {
             "count": 79,
@@ -11831,10 +11831,10 @@
           }
         },
         "prior_31_90": {
-          "count": 1,
-          "median": 524.99,
-          "low": 524.99,
-          "high": 524.99
+          "count": 0,
+          "median": null,
+          "low": null,
+          "high": null
         },
         "recent_sales": [
           {
@@ -12272,13 +12272,13 @@
             "p75": null
           },
           "90": {
-            "count": 5,
-            "median": 270.0,
-            "median_delivered": 284.99,
+            "count": 4,
+            "median": 272.5,
+            "median_delivered": 285.0,
             "low": 250.0,
             "high": 289.99,
-            "p25": 260.0,
-            "p75": 275.0
+            "p25": 265.0,
+            "p75": 278.75
           },
           "180": {
             "count": 98,
@@ -12300,8 +12300,8 @@
           }
         },
         "prior_31_90": {
-          "count": 5,
-          "median": 270.0,
+          "count": 4,
+          "median": 272.5,
           "low": 250.0,
           "high": 289.99
         },
@@ -12741,13 +12741,13 @@
             "p75": null
           },
           "90": {
-            "count": 13,
-            "median": 459.99,
-            "median_delivered": 469.98,
-            "low": 439.99,
+            "count": 8,
+            "median": 464.99,
+            "median_delivered": 467.57,
+            "low": 450.0,
             "high": 514.95,
-            "p25": 450.0,
-            "p75": 480.0
+            "p25": 453.75,
+            "p75": 476.25
           },
           "180": {
             "count": 200,
@@ -12769,9 +12769,9 @@
           }
         },
         "prior_31_90": {
-          "count": 13,
-          "median": 459.99,
-          "low": 439.99,
+          "count": 8,
+          "median": 464.99,
+          "low": 450.0,
           "high": 514.95
         },
         "recent_sales": [
@@ -13210,13 +13210,13 @@
             "p75": null
           },
           "90": {
-            "count": 3,
-            "median": 264.99,
-            "median_delivered": 264.99,
-            "low": 259.99,
+            "count": 2,
+            "median": 274.99,
+            "median_delivered": 274.99,
+            "low": 264.99,
             "high": 284.99,
-            "p25": 262.49,
-            "p75": 274.99
+            "p25": 269.99,
+            "p75": 279.99
           },
           "180": {
             "count": 99,
@@ -13238,9 +13238,9 @@
           }
         },
         "prior_31_90": {
-          "count": 3,
-          "median": 264.99,
-          "low": 259.99,
+          "count": 2,
+          "median": 274.99,
+          "low": 264.99,
           "high": 284.99
         },
         "recent_sales": [
@@ -13679,13 +13679,13 @@
             "p75": null
           },
           "90": {
-            "count": 4,
-            "median": 268.0,
-            "median_delivered": 271.63,
+            "count": 3,
+            "median": 265.99,
+            "median_delivered": 273.26,
             "low": 264.99,
             "high": 278.88,
-            "p25": 265.74,
-            "p75": 272.22
+            "p25": 265.49,
+            "p75": 272.44
           },
           "180": {
             "count": 114,
@@ -13707,8 +13707,8 @@
           }
         },
         "prior_31_90": {
-          "count": 4,
-          "median": 268.0,
+          "count": 3,
+          "median": 265.99,
           "low": 264.99,
           "high": 278.88
         },
@@ -14148,13 +14148,13 @@
             "p75": null
           },
           "90": {
-            "count": 16,
-            "median": 225.0,
-            "median_delivered": 231.88,
+            "count": 15,
+            "median": 224.99,
+            "median_delivered": 230.9,
             "low": 205.0,
             "high": 254.88,
-            "p25": 219.5,
-            "p75": 242.22
+            "p25": 219.0,
+            "p75": 235.0
           },
           "180": {
             "count": 210,
@@ -14176,8 +14176,8 @@
           }
         },
         "prior_31_90": {
-          "count": 16,
-          "median": 225.0,
+          "count": 15,
+          "median": 224.99,
           "low": 205.0,
           "high": 254.88
         },
@@ -14617,13 +14617,13 @@
             "p75": null
           },
           "90": {
-            "count": 43,
+            "count": 40,
             "median": 310.0,
-            "median_delivered": 316.27,
+            "median_delivered": 317.63,
             "low": 281.6,
             "high": 394.95,
             "p25": 305.0,
-            "p75": 321.89
+            "p75": 324.84
           },
           "180": {
             "count": 214,
@@ -14645,7 +14645,7 @@
           }
         },
         "prior_31_90": {
-          "count": 43,
+          "count": 40,
           "median": 310.0,
           "low": 281.6,
           "high": 394.95
@@ -15086,13 +15086,13 @@
             "p75": null
           },
           "90": {
-            "count": 3,
-            "median": 750.0,
-            "median_delivered": 757.09,
+            "count": 2,
+            "median": 781.84,
+            "median_delivered": 826.74,
             "low": 663.8,
             "high": 899.88,
-            "p25": 706.9,
-            "p75": 824.94
+            "p25": 722.82,
+            "p75": 840.86
           },
           "180": {
             "count": 42,
@@ -15114,8 +15114,8 @@
           }
         },
         "prior_31_90": {
-          "count": 3,
-          "median": 750.0,
+          "count": 2,
+          "median": 781.84,
           "low": 663.8,
           "high": 899.88
         },
@@ -15555,10 +15555,10 @@
             "p75": null
           },
           "90": {
-            "count": 5,
-            "median": 730.0,
-            "median_delivered": 737.09,
-            "low": 719.99,
+            "count": 4,
+            "median": 740.0,
+            "median_delivered": 747.68,
+            "low": 730.0,
             "high": 750.0,
             "p25": 730.0,
             "p75": 749.99
@@ -15583,9 +15583,9 @@
           }
         },
         "prior_31_90": {
-          "count": 5,
-          "median": 730.0,
-          "low": 719.99,
+          "count": 4,
+          "median": 740.0,
+          "low": 730.0,
           "high": 750.0
         },
         "recent_sales": [
@@ -16024,13 +16024,13 @@
             "p75": null
           },
           "90": {
-            "count": 10,
-            "median": 335.0,
-            "median_delivered": 344.95,
-            "low": 318.0,
-            "high": 365.0,
-            "p25": 321.24,
-            "p75": 353.65
+            "count": 7,
+            "median": 325.0,
+            "median_delivered": 339.9,
+            "low": 320.0,
+            "high": 354.95,
+            "p25": 322.48,
+            "p75": 349.94
           },
           "180": {
             "count": 161,
@@ -16052,10 +16052,10 @@
           }
         },
         "prior_31_90": {
-          "count": 10,
-          "median": 335.0,
-          "low": 318.0,
-          "high": 365.0
+          "count": 7,
+          "median": 325.0,
+          "low": 320.0,
+          "high": 354.95
         },
         "recent_sales": [
           {
@@ -16493,13 +16493,13 @@
             "p75": null
           },
           "90": {
-            "count": 4,
-            "median": 832.5,
-            "median_delivered": 845.47,
-            "low": 690.0,
+            "count": 3,
+            "median": 865.0,
+            "median_delivered": 879.85,
+            "low": 799.99,
             "high": 884.99,
-            "p25": 772.49,
-            "p75": 870.0
+            "p25": 832.5,
+            "p75": 875.0
           },
           "180": {
             "count": 43,
@@ -16521,9 +16521,9 @@
           }
         },
         "prior_31_90": {
-          "count": 4,
-          "median": 832.5,
-          "low": 690.0,
+          "count": 3,
+          "median": 865.0,
+          "low": 799.99,
           "high": 884.99
         },
         "recent_sales": [
