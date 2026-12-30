@@ -666,11 +666,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 287.72,
-        "snapshot_date": "2026-12-29",
-        "updated_at": "2026-12-29T07:06:23.535044+00:00",
+        "snapshot_date": "2026-12-30",
+        "updated_at": "2026-12-30T06:23:44.574765+00:00",
         "listing_count": 14,
         "stale": false,
-        "freshness_days": 0.69
+        "freshness_days": 0.0
       }
     },
     "2024-25-merlin-uefa-delight": {
@@ -771,7 +771,7 @@
         "updated_at": "2026-12-28T11:29:35.363355+00:00",
         "listing_count": 8,
         "stale": true,
-        "freshness_days": 1.51
+        "freshness_days": 1.79
       }
     },
     "2024-25-chrome-uefa-hobby": {
@@ -1360,7 +1360,7 @@
         "updated_at": "2026-12-29T17:18:07.150352+00:00",
         "listing_count": 4,
         "stale": false,
-        "freshness_days": 0.27
+        "freshness_days": 0.55
       }
     },
     "2024-25-inception-uefa-hobby": {
@@ -2634,7 +2634,7 @@
         "updated_at": "2026-12-29T23:40:01.683665+00:00",
         "listing_count": 15,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.28
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -3893,11 +3893,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 105.99,
-        "snapshot_date": "2026-12-29",
-        "updated_at": "2026-12-29T07:06:23.535044+00:00",
+        "snapshot_date": "2026-12-30",
+        "updated_at": "2026-12-30T06:23:44.574765+00:00",
         "listing_count": 19,
         "stale": false,
-        "freshness_days": 0.69
+        "freshness_days": 0.0
       }
     },
     "2025-26-chrome-uefa-hobby": {
@@ -3960,7 +3960,7 @@
         "updated_at": "2026-12-28T11:29:35.363355+00:00",
         "listing_count": 28,
         "stale": true,
-        "freshness_days": 1.51
+        "freshness_days": 1.79
       }
     },
     "2025-26-chrome-uefa-jumbo": {
@@ -6770,7 +6770,7 @@
         "updated_at": "2026-12-29T17:18:07.150352+00:00",
         "listing_count": 17,
         "stale": false,
-        "freshness_days": 0.27
+        "freshness_days": 0.55
       }
     },
     "2025-26-uefa-flagship-hobby": {
@@ -7010,7 +7010,7 @@
         "updated_at": "2026-12-29T23:40:01.683665+00:00",
         "listing_count": 11,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.28
       }
     },
     "2025-26-chrome-premier-league-tin": {
@@ -7610,11 +7610,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 23.75,
-        "snapshot_date": "2026-12-29",
-        "updated_at": "2026-12-29T07:06:23.535044+00:00",
+        "snapshot_date": "2026-12-30",
+        "updated_at": "2026-12-30T06:23:44.574765+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.69
+        "freshness_days": 0.0
       }
     },
     "2026-27-premier-league-flagship-mega": {
@@ -7715,7 +7715,7 @@
         "updated_at": "2026-12-28T11:29:35.363355+00:00",
         "listing_count": 18,
         "stale": true,
-        "freshness_days": 1.51
+        "freshness_days": 1.79
       }
     },
     "one-piece-op-01": {
@@ -7841,7 +7841,7 @@
         "updated_at": "2026-12-29T17:18:07.150352+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.27
+        "freshness_days": 0.55
       }
     },
     "one-piece-op-03": {
@@ -7967,7 +7967,7 @@
         "updated_at": "2026-12-29T23:40:01.683665+00:00",
         "listing_count": 23,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.28
       }
     },
     "one-piece-op-05": {
@@ -8152,11 +8152,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 16.75,
-        "snapshot_date": "2026-12-29",
-        "updated_at": "2026-12-29T07:06:23.535044+00:00",
+        "snapshot_date": "2026-12-30",
+        "updated_at": "2026-12-30T06:23:44.574765+00:00",
         "listing_count": 21,
         "stale": false,
-        "freshness_days": 0.69
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-08": {
@@ -8219,7 +8219,7 @@
         "updated_at": "2026-12-28T11:29:35.363355+00:00",
         "listing_count": 25,
         "stale": true,
-        "freshness_days": 1.51
+        "freshness_days": 1.79
       }
     },
     "one-piece-op-09": {
@@ -8345,7 +8345,7 @@
         "updated_at": "2026-12-29T17:18:07.150352+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.27
+        "freshness_days": 0.55
       }
     },
     "one-piece-op-11": {
@@ -8471,7 +8471,7 @@
         "updated_at": "2026-12-29T23:40:01.683665+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.28
       }
     },
     "one-piece-op-13": {
@@ -8656,11 +8656,11 @@
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
         "floor": 84.99,
-        "snapshot_date": "2026-12-29",
-        "updated_at": "2026-12-29T07:06:23.535044+00:00",
+        "snapshot_date": "2026-12-30",
+        "updated_at": "2026-12-30T06:23:44.574765+00:00",
         "listing_count": 1,
         "stale": false,
-        "freshness_days": 0.69
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-16": {
@@ -8849,7 +8849,7 @@
         "updated_at": "2026-12-29T17:18:07.150352+00:00",
         "listing_count": 24,
         "stale": false,
-        "freshness_days": 0.27
+        "freshness_days": 0.55
       }
     },
     "one-piece-eb-02": {
@@ -8975,7 +8975,7 @@
         "updated_at": "2026-12-29T23:40:01.683665+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.28
       }
     },
     "one-piece-prb-01": {
