@@ -718,7 +718,7 @@
       "candidates": []
     },
     "one-piece-op-07": {
-      "checked_at": "2026-12-30T06:23:44.574765+00:00",
+      "checked_at": "2026-12-31T06:19:48.557740+00:00",
       "candidates": [
         {
           "title": "Protector For One Piece OP-07 Booster Box",
@@ -1038,7 +1038,7 @@
       ]
     },
     "one-piece-op-15": {
-      "checked_at": "2026-12-30T06:23:44.574765+00:00",
+      "checked_at": "2026-12-31T06:19:48.557740+00:00",
       "candidates": [
         {
           "title": "OP-15 KAMI\u2019s Island Booster Box JP Sealed One Piece US SELLER SHIPS NOW!",
@@ -1762,7 +1762,7 @@
       ]
     },
     "2026-27-premier-league-flagship-value": {
-      "checked_at": "2026-12-30T06:23:44.574765+00:00",
+      "checked_at": "2026-12-31T06:19:48.557740+00:00",
       "candidates": [
         {
           "title": "2026/27 Topps Premier League Flagship Edition Value Box Sealed 6 Packs",
@@ -1945,6 +1945,21 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/ti4AAeSwWXprENrp/s-l1600.jpg"
         },
         {
+          "title": "Topps Premier League 2026/27 Flagship Value Box (60 Cards)",
+          "url": "https://www.ebay.com/itm/237245356279?nordt=true",
+          "item_price": 27.99,
+          "shipping": 8.69,
+          "delivered_price": 36.68,
+          "comparison_price": 36.68,
+          "shipping_known": true,
+          "shipping_text": "$8.69",
+          "market_state": "ACTIVE_BIN_API",
+          "source": "ebaysoldlistingsapi_active",
+          "seller": "hossahunter22",
+          "listing_id": "237245356279",
+          "thumbnail_url": "https://i.ebayimg.com/images/g/YYQAAeSwiAtrHh8N/s-l1600.jpg"
+        },
+        {
           "title": "2026/27 Topps Flagship Premier League Soccer Value Blaster Box SEALED IN HAND",
           "url": "https://www.ebay.com/itm/257765812283?nordt=true",
           "item_price": 30.09,
@@ -1975,6 +1990,21 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/UmIAAeSwLfZq4C1o/s-l1600.jpg"
         },
         {
+          "title": "Topps Premier League 2026/27 Flagship Edition Value Box Green Voltage/Mayhem",
+          "url": "https://www.ebay.com/itm/800841657884?nordt=true",
+          "item_price": 30.0,
+          "shipping": 8.22,
+          "delivered_price": 38.22,
+          "comparison_price": 38.22,
+          "shipping_known": true,
+          "shipping_text": "$8.22",
+          "market_state": "ACTIVE_BIN_API",
+          "source": "ebaysoldlistingsapi_active",
+          "seller": "jona644896",
+          "listing_id": "800841657884",
+          "thumbnail_url": "https://i.ebayimg.com/images/g/S5wAAeSwQa9q36Zd/s-l1600.jpg"
+        },
+        {
           "title": "Topps Premier League 2026-27 Flagship Edition Value Box 60 Cards",
           "url": "https://www.ebay.com/itm/840048608212?nordt=true",
           "item_price": 29.99,
@@ -1990,21 +2020,6 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/OmIAAeSwYWFq2ix8/s-l1600.jpg"
         },
         {
-          "title": "Topps Premier League 2026/27 Flagship Value Box (60 Cards)",
-          "url": "https://www.ebay.com/itm/237245356279?nordt=true",
-          "item_price": 29.99,
-          "shipping": 8.69,
-          "delivered_price": 38.68,
-          "comparison_price": 38.68,
-          "shipping_known": true,
-          "shipping_text": "$8.69",
-          "market_state": "ACTIVE_BIN_API",
-          "source": "ebaysoldlistingsapi_active",
-          "seller": "hossahunter22",
-          "listing_id": "237245356279",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/YYQAAeSwiAtrHh8N/s-l1600.jpg"
-        },
-        {
           "title": "2026-27 Topps English Premier League Soccer Value Box",
           "url": "https://www.ebay.com/itm/206783014713?nordt=true",
           "item_price": 25.0,
@@ -2018,21 +2033,6 @@
           "seller": "fastbreaktradingcards23",
           "listing_id": "206783014713",
           "thumbnail_url": "https://i.ebayimg.com/images/g/dQUAAeSwd0NrKSY~/s-l1600.jpg"
-        },
-        {
-          "title": "2026-27 Topps Flagship English Premier League Soccer Value Box",
-          "url": "https://www.ebay.com/itm/920131934393?nordt=true",
-          "item_price": 29.95,
-          "shipping": 10.55,
-          "delivered_price": 40.5,
-          "comparison_price": 40.5,
-          "shipping_known": true,
-          "shipping_text": "$10.55",
-          "market_state": "ACTIVE_BIN_API",
-          "source": "ebaysoldlistingsapi_active",
-          "seller": "digitalheroes",
-          "listing_id": "920131934393",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/1h0AAeSwm9tq9NEa/s-l1600.jpg"
         },
         {
           "title": "2026/27 Topps Premier League Soccer Flagship Edition Blaster Box Factory Sealed",
@@ -2125,6 +2125,21 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/3KwAAeSw581q2SBS/s-l1600.jpg"
         },
         {
+          "title": "2026-27 Topps Premier League Flagship Value Box Soccer Sealed",
+          "url": "https://www.ebay.com/itm/407464859105?nordt=true",
+          "item_price": 35.0,
+          "shipping": 8.69,
+          "delivered_price": 43.69,
+          "comparison_price": 43.69,
+          "shipping_known": true,
+          "shipping_text": "$8.69",
+          "market_state": "ACTIVE_BIN_API",
+          "source": "ebaysoldlistingsapi_active",
+          "seller": "sportsareawsome",
+          "listing_id": "407464859105",
+          "thumbnail_url": "https://i.ebayimg.com/images/g/ldAAAeSw-C5rNEb5/s-l1600.jpg"
+        },
+        {
           "title": "2026-27 TOPPS FLAGSHIP ENGLISH PREMIER LEAGUE VALUE BLASTER BOX EPL Brand New",
           "url": "https://www.ebay.com/itm/137797807893?nordt=true",
           "item_price": 38.0,
@@ -2198,21 +2213,6 @@
           "seller": "legendssportsandgames",
           "listing_id": "407301958470",
           "thumbnail_url": "https://i.ebayimg.com/images/g/lvYAAeSwRixq1mPy/s-l1600.jpg"
-        },
-        {
-          "title": "2026/27 Topps Flagship Edition English Premier League Value Box",
-          "url": "https://www.ebay.com/itm/287596626975?nordt=true",
-          "item_price": 49.99,
-          "shipping": 0.0,
-          "delivered_price": 49.99,
-          "comparison_price": 49.99,
-          "shipping_known": true,
-          "shipping_text": "FREE",
-          "market_state": "ACTIVE_BIN_API",
-          "source": "ebaysoldlistingsapi_active",
-          "seller": "occoins2015",
-          "listing_id": "287596626975",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/bQYAAeSw-TFqruXk/s-l1600.jpg"
         }
       ]
     },
@@ -3906,17 +3906,17 @@
       ]
     },
     "2024-25-merlin-uefa-hobby": {
-      "checked_at": "2026-12-30T06:23:44.574765+00:00",
+      "checked_at": "2026-12-31T06:19:48.557740+00:00",
       "candidates": [
         {
           "title": "Topps Merlin UEFA Champions League 2024/25 Trading Hobby Box x1",
           "url": "https://www.ebay.com/itm/900170031451?nordt=true",
-          "item_price": 255.48,
-          "shipping": 32.24,
-          "delivered_price": 287.72,
-          "comparison_price": 287.72,
+          "item_price": 254.04,
+          "shipping": 32.06,
+          "delivered_price": 286.1,
+          "comparison_price": 286.1,
           "shipping_known": true,
-          "shipping_text": "$32.24",
+          "shipping_text": "$32.06",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
           "seller": "lrzcards",
@@ -4076,12 +4076,12 @@
         {
           "title": "Topps Merlin 2024/25 UEFA Club Competitions UCC Hobby Box: 72 cards+ Chrome Auto",
           "url": "https://www.ebay.com/itm/257454018809?nordt=true",
-          "item_price": 357.67,
-          "shipping": 29.6,
-          "delivered_price": 387.27,
-          "comparison_price": 387.27,
+          "item_price": 355.66,
+          "shipping": 29.43,
+          "delivered_price": 385.09,
+          "comparison_price": 385.09,
           "shipping_known": true,
-          "shipping_text": "$29.60",
+          "shipping_text": "$29.43",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
           "seller": "loch_lomond_news",
@@ -4091,12 +4091,12 @@
         {
           "title": "Topps Chrome Merlin UEFA Club Competitions Soccer Hobby Box 2024/25 Sealed",
           "url": "https://www.ebay.com/itm/407284972236?nordt=true",
-          "item_price": 402.38,
-          "shipping": 31.14,
-          "delivered_price": 433.52,
-          "comparison_price": 433.52,
+          "item_price": 438.21,
+          "shipping": 32.28,
+          "delivered_price": 470.49,
+          "comparison_price": 470.49,
           "shipping_known": true,
-          "shipping_text": "$31.14",
+          "shipping_text": "$32.28",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
           "seller": "maniasports",
@@ -5116,7 +5116,7 @@
       ]
     },
     "2025-26-chrome-uefa-mega": {
-      "checked_at": "2026-12-30T06:23:44.574765+00:00",
+      "checked_at": "2026-12-31T06:19:48.557740+00:00",
       "candidates": [
         {
           "title": "2025-26 Topps Chrome UEFA Club Competitions Mega Box Factory Sealed UCC Soccer",
@@ -5164,19 +5164,19 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/5CIAAeSwlKlp~UlH/s-l1600.jpg"
         },
         {
-          "title": "Topps Chrome 2025/26 UEFA Club Competitions Sealed MegaBox Exclusive X-Fractors",
-          "url": "https://www.ebay.com/itm/801040315444?nordt=true",
-          "item_price": 110.0,
+          "title": "Topps Chrome UEFA Champions League 2025/26 Sealed Mega Box 42 Cards",
+          "url": "https://www.ebay.com/itm/366906336068?nordt=true",
+          "item_price": 109.0,
           "shipping": 0.0,
-          "delivered_price": 110.0,
-          "comparison_price": 110.0,
+          "delivered_price": 109.0,
+          "comparison_price": 109.0,
           "shipping_known": true,
           "shipping_text": "FREE",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
-          "seller": "gametimet-0",
-          "listing_id": "801040315444",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/-~YAAeSw-kNrH2~3/s-l1600.jpg"
+          "seller": "sipati_0",
+          "listing_id": "366906336068",
+          "thumbnail_url": "https://i.ebayimg.com/images/g/p0QAAeSwV8JrMBbg/s-l1600.jpg"
         },
         {
           "title": "2025-26 TOPPS CHROME UEFA Club Competitions MEGA BOX (42 Cards) UCC Soccer New",
@@ -5194,19 +5194,19 @@
           "thumbnail_url": "https://i.ebayimg.com/images/g/NPYAAeSwtMVqqeTp/s-l1600.jpg"
         },
         {
-          "title": "Topps Chrome UEFA Champions League 2025/26 Sealed Mega Box 42 Cards",
-          "url": "https://www.ebay.com/itm/366906336068?nordt=true",
-          "item_price": 109.0,
-          "shipping": 8.69,
-          "delivered_price": 117.69,
-          "comparison_price": 117.69,
+          "title": "Topps Chrome 2025/26 UEFA Club Competitions Sealed MegaBox Exclusive X-Fractors",
+          "url": "https://www.ebay.com/itm/801040315444?nordt=true",
+          "item_price": 115.0,
+          "shipping": 0.0,
+          "delivered_price": 115.0,
+          "comparison_price": 115.0,
           "shipping_known": true,
-          "shipping_text": "$8.69",
+          "shipping_text": "FREE",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
-          "seller": "sipati_0",
-          "listing_id": "366906336068",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/p0QAAeSwV8JrMBbg/s-l1600.jpg"
+          "seller": "gametimet-0",
+          "listing_id": "801040315444",
+          "thumbnail_url": "https://i.ebayimg.com/images/g/-~YAAeSw-kNrH2~3/s-l1600.jpg"
         },
         {
           "title": "2025-26 Topps Chrome\u00ae UEFA Club Competitions Mega Box.",
@@ -5226,12 +5226,12 @@
         {
           "title": "2025/26 Topps Chrome UEFA Club Competitions Mega Box English Factory Sealed",
           "url": "https://www.ebay.com/itm/227681153394?nordt=true",
-          "item_price": 107.96,
-          "shipping": 14.42,
-          "delivered_price": 122.38,
-          "comparison_price": 122.38,
+          "item_price": 107.41,
+          "shipping": 14.34,
+          "delivered_price": 121.75,
+          "comparison_price": 121.75,
           "shipping_known": true,
-          "shipping_text": "$14.42",
+          "shipping_text": "$14.34",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
           "seller": "dollyscards",
@@ -5281,7 +5281,7 @@
           "source": "ebaysoldlistingsapi_active",
           "seller": "dacardworld",
           "listing_id": "377692989476",
-          "thumbnail_url": "https://i.ebayimg.com/images/g/fTQAAeSwZY9rDslZ/s-l1600.jpg"
+          "thumbnail_url": "https://i.ebayimg.com/images/g/OCQAAeSw--xrNJXc/s-l1600.jpg"
         },
         {
           "title": "2025-26 TOPPS CHROME UEFA Club Competitions MEGA BOX (42 Cards) UCC Soccer New",
@@ -5301,12 +5301,12 @@
         {
           "title": "SEASON 2025-26 TOPPS CHROME UCC UEFA CLUB COMPETITIONS MEGA BOX - FACTORY SEALED",
           "url": "https://www.ebay.com/itm/128227636384?nordt=true",
-          "item_price": 153.22,
-          "shipping": 24.73,
-          "delivered_price": 177.95,
-          "comparison_price": 177.95,
+          "item_price": 152.36,
+          "shipping": 24.59,
+          "delivered_price": 176.95,
+          "comparison_price": 176.95,
           "shipping_known": true,
-          "shipping_text": "$24.73",
+          "shipping_text": "$24.59",
           "market_state": "ACTIVE_BIN_API",
           "source": "ebaysoldlistingsapi_active",
           "seller": "had1659",
@@ -5361,10 +5361,10 @@
         {
           "title": "2025-26 TOPPS CHROME UEFA CLUB COMPETITIONS SOCCER SEALED MEGA BOX NEW IN STOCK!",
           "url": "https://www.ebay.com/itm/820369521696?nordt=true",
-          "item_price": 220.69,
+          "item_price": 219.43,
           "shipping": 0.0,
-          "delivered_price": 220.69,
-          "comparison_price": 220.69,
+          "delivered_price": 219.43,
+          "comparison_price": 219.43,
           "shipping_known": true,
           "shipping_text": "FREE",
           "market_state": "ACTIVE_BIN_API",
@@ -5376,10 +5376,10 @@
         {
           "title": "2025-26 TOPPS CHROME UEFA CLUB COMPETITIONS SOCCER SEALED MEGA BOX NEW IN STOCK!",
           "url": "https://www.ebay.com/itm/377519913541?nordt=true",
-          "item_price": 220.69,
+          "item_price": 219.43,
           "shipping": 0.0,
-          "delivered_price": 220.69,
-          "comparison_price": 220.69,
+          "delivered_price": 219.43,
+          "comparison_price": 219.43,
           "shipping_known": true,
           "shipping_text": "FREE",
           "market_state": "ACTIVE_BIN_API",
