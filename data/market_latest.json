@@ -670,7 +670,7 @@
         "updated_at": "2027-01-01T06:53:50.100638+00:00",
         "listing_count": 14,
         "stale": false,
-        "freshness_days": 0.44
+        "freshness_days": 0.7
       }
     },
     "2024-25-merlin-uefa-delight": {
@@ -1218,8 +1218,8 @@
         "snapshot_date": "2026-12-31",
         "updated_at": "2026-12-31T14:44:30.241544+00:00",
         "listing_count": 10,
-        "stale": false,
-        "freshness_days": 1.11
+        "stale": true,
+        "freshness_days": 1.37
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -1360,7 +1360,7 @@
         "updated_at": "2027-01-01T17:25:37.587446+00:00",
         "listing_count": 5,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.26
       }
     },
     "2024-25-inception-uefa-hobby": {
@@ -1594,21 +1594,21 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"Merlin\" \"Premier League\" \"Blaster\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Merlin%22+%22Premier+League%22+%22Blaster%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 14,
+      "candidate_count": 13,
       "best": {
-        "title": "2026 Topps Merlin Premier League Soccer EPL Blaster Box Factory Sealed",
-        "url": "https://www.ebay.com/itm/920225995542?nordt=true",
-        "item_price": 29.0,
-        "shipping": 7.99,
-        "delivered_price": 36.99,
-        "comparison_price": 36.99,
+        "title": "2026 Topps Merlin Premier League Soccer Blaster Box New Factory Sealed",
+        "url": "https://www.ebay.com/itm/287775385645?nordt=true",
+        "item_price": 34.99,
+        "shipping": 6.66,
+        "delivered_price": 41.65,
+        "comparison_price": 41.65,
         "shipping_known": true,
-        "shipping_text": "$7.99",
+        "shipping_text": "$6.66",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "triplediamond-bensalempa",
-        "listing_id": "920225995542",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/ub0AAeSwootrFfWH/s-l1600.jpg"
+        "seller": "sharpie1979",
+        "listing_id": "287775385645",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/8DoAAeSwWM9rEJ9r/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -2629,12 +2629,12 @@
       },
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 36.99,
-        "snapshot_date": "2026-12-31",
-        "updated_at": "2026-12-31T21:26:37.708482+00:00",
-        "listing_count": 14,
+        "floor": 41.65,
+        "snapshot_date": "2027-01-01",
+        "updated_at": "2027-01-01T23:38:22.800966+00:00",
+        "listing_count": 13,
         "stale": false,
-        "freshness_days": 0.83
+        "freshness_days": 0.0
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -3897,7 +3897,7 @@
         "updated_at": "2027-01-01T06:53:50.100638+00:00",
         "listing_count": 19,
         "stale": false,
-        "freshness_days": 0.44
+        "freshness_days": 0.7
       }
     },
     "2025-26-chrome-uefa-hobby": {
@@ -5588,8 +5588,8 @@
         "snapshot_date": "2026-12-31",
         "updated_at": "2026-12-31T14:44:30.241544+00:00",
         "listing_count": 23,
-        "stale": false,
-        "freshness_days": 1.11
+        "stale": true,
+        "freshness_days": 1.37
       },
       "active_source": "ebaysoldlistingsapi_active",
       "public_ebay_reason": "authenticated active API snapshot"
@@ -6770,7 +6770,7 @@
         "updated_at": "2027-01-01T17:25:37.587446+00:00",
         "listing_count": 17,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.26
       }
     },
     "2025-26-uefa-flagship-hobby": {
@@ -6954,16 +6954,16 @@
       "status": "VERIFIED",
       "query": "\"2025-26\" \"Topps\" \"Chrome\" \"Premier League\" \"Blaster\" \"box\" -women -womens -\"women's\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%222025-26%22+%22Topps%22+%22Chrome%22+%22Premier+League%22+%22Blaster%22+%22box%22+-women+-womens+-%22women%27s%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 8,
+      "candidate_count": 11,
       "best": {
         "title": "2026 Topps Chrome Premier League Value Box Brand New Sealed",
         "url": "https://www.ebay.com/itm/117575082349?nordt=true",
-        "item_price": 32.5,
-        "shipping": 7.21,
-        "delivered_price": 39.71,
-        "comparison_price": 39.71,
+        "item_price": 32.0,
+        "shipping": 6.59,
+        "delivered_price": 38.59,
+        "comparison_price": 38.59,
         "shipping_known": true,
-        "shipping_text": "$7.21",
+        "shipping_text": "$6.59",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "replacematt",
@@ -7005,12 +7005,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 39.71,
-        "snapshot_date": "2026-12-31",
-        "updated_at": "2026-12-31T21:26:37.708482+00:00",
-        "listing_count": 8,
+        "floor": 38.59,
+        "snapshot_date": "2027-01-01",
+        "updated_at": "2027-01-01T23:38:22.800966+00:00",
+        "listing_count": 11,
         "stale": false,
-        "freshness_days": 0.83
+        "freshness_days": 0.0
       }
     },
     "2025-26-chrome-premier-league-tin": {
@@ -7614,7 +7614,7 @@
         "updated_at": "2027-01-01T06:53:50.100638+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.44
+        "freshness_days": 0.7
       }
     },
     "2026-27-premier-league-flagship-mega": {
@@ -7777,8 +7777,8 @@
         "snapshot_date": "2026-12-31",
         "updated_at": "2026-12-31T14:44:30.241544+00:00",
         "listing_count": 30,
-        "stale": false,
-        "freshness_days": 1.11
+        "stale": true,
+        "freshness_days": 1.37
       }
     },
     "one-piece-op-02": {
@@ -7841,7 +7841,7 @@
         "updated_at": "2027-01-01T17:25:37.587446+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.26
       }
     },
     "one-piece-op-03": {
@@ -7911,16 +7911,16 @@
       "status": "VERIFIED",
       "query": "\"OP-04\" \"One Piece\" \"Booster Box\" -Japanese -Japan -JP -case -\"starter deck\" -\"double pack\" -\"sleeved booster\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22OP-04%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 24,
+      "candidate_count": 25,
       "best": {
         "title": "One Piece Kingdoms of Intrigue - Booster Box - Kingdoms of Intrigue (OP04)",
         "url": "https://www.ebay.com/itm/257072643823?nordt=true",
         "item_price": 7.75,
-        "shipping": 6.76,
-        "delivered_price": 14.51,
-        "comparison_price": 14.51,
+        "shipping": 7.63,
+        "delivered_price": 15.38,
+        "comparison_price": 15.38,
         "shipping_known": true,
-        "shipping_text": "$6.76",
+        "shipping_text": "$7.63",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
         "seller": "tnc869",
@@ -7962,12 +7962,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 14.51,
-        "snapshot_date": "2026-12-31",
-        "updated_at": "2026-12-31T21:26:37.708482+00:00",
-        "listing_count": 24,
+        "floor": 15.38,
+        "snapshot_date": "2027-01-01",
+        "updated_at": "2027-01-01T23:38:22.800966+00:00",
+        "listing_count": 25,
         "stale": false,
-        "freshness_days": 0.83
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-05": {
@@ -8156,7 +8156,7 @@
         "updated_at": "2027-01-01T06:53:50.100638+00:00",
         "listing_count": 20,
         "stale": false,
-        "freshness_days": 0.44
+        "freshness_days": 0.7
       }
     },
     "one-piece-op-08": {
@@ -8281,8 +8281,8 @@
         "snapshot_date": "2026-12-31",
         "updated_at": "2026-12-31T14:44:30.241544+00:00",
         "listing_count": 30,
-        "stale": false,
-        "freshness_days": 1.11
+        "stale": true,
+        "freshness_days": 1.37
       }
     },
     "one-piece-op-10": {
@@ -8345,7 +8345,7 @@
         "updated_at": "2027-01-01T17:25:37.587446+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.26
       }
     },
     "one-piece-op-11": {
@@ -8415,21 +8415,21 @@
       "status": "VERIFIED",
       "query": "\"OP-12\" \"One Piece\" \"Booster Box\" -Japanese -Japan -JP -case -\"starter deck\" -\"double pack\" -\"sleeved booster\"",
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22OP-12%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
-      "candidate_count": 28,
+      "candidate_count": 29,
       "best": {
-        "title": "One Piece Legacy Of The Master Booster Box New Sealed OP12",
-        "url": "https://www.ebay.com/itm/860095120338?nordt=true",
-        "item_price": 239.0,
-        "shipping": 14.4,
-        "delivered_price": 253.4,
-        "comparison_price": 253.4,
+        "title": "One Piece Card Game OP-12 Legacy Of The Master Booster Box English NEW Sealed",
+        "url": "https://www.ebay.com/itm/860282593214?nordt=true",
+        "item_price": 249.99,
+        "shipping": 0.0,
+        "delivered_price": 249.99,
+        "comparison_price": 249.99,
         "shipping_known": true,
-        "shipping_text": "$14.40",
+        "shipping_text": "FREE",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "miguel_4565",
-        "listing_id": "860095120338",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/8McAAeSwJOtqvy8r/s-l1600.jpg"
+        "seller": "eweng",
+        "listing_id": "860282593214",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/ulsAAeSw5YVrNwdo/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -8466,12 +8466,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 253.4,
-        "snapshot_date": "2026-12-31",
-        "updated_at": "2026-12-31T21:26:37.708482+00:00",
-        "listing_count": 28,
+        "floor": 249.99,
+        "snapshot_date": "2027-01-01",
+        "updated_at": "2027-01-01T23:38:22.800966+00:00",
+        "listing_count": 29,
         "stale": false,
-        "freshness_days": 0.83
+        "freshness_days": 0.0
       }
     },
     "one-piece-op-13": {
@@ -8660,7 +8660,7 @@
         "updated_at": "2027-01-01T06:53:50.100638+00:00",
         "listing_count": 1,
         "stale": false,
-        "freshness_days": 0.44
+        "freshness_days": 0.7
       }
     },
     "one-piece-op-16": {
@@ -8785,8 +8785,8 @@
         "snapshot_date": "2026-12-31",
         "updated_at": "2026-12-31T14:44:30.241544+00:00",
         "listing_count": 30,
-        "stale": false,
-        "freshness_days": 1.11
+        "stale": true,
+        "freshness_days": 1.37
       }
     },
     "one-piece-eb-01": {
@@ -8849,7 +8849,7 @@
         "updated_at": "2027-01-01T17:25:37.587446+00:00",
         "listing_count": 23,
         "stale": false,
-        "freshness_days": 0.0
+        "freshness_days": 0.26
       }
     },
     "one-piece-eb-02": {
@@ -8921,19 +8921,19 @@
       "search_url": "https://www.ebay.com/sch/i.html?_nkw=%22EB-03%22+%22One+Piece%22+%22Booster+Box%22+-Japanese+-Japan+-JP+-case+-%22starter+deck%22+-%22double+pack%22+-%22sleeved+booster%22&LH_BIN=1&LH_ItemCondition=1000&_sop=15",
       "candidate_count": 30,
       "best": {
-        "title": "One Piece Card Game EB-03 Heroines Edition Booster Box English Factory Sealed",
-        "url": "https://www.ebay.com/itm/237270221875?nordt=true",
-        "item_price": 254.99,
-        "shipping": 0.0,
-        "delivered_price": 254.99,
-        "comparison_price": 254.99,
+        "title": "One Piece Card Game Heroines Edition Extra Booster EB-03 ENGLISH SEALED",
+        "url": "https://www.ebay.com/itm/406711687870?nordt=true",
+        "item_price": 16.99,
+        "shipping": 8.69,
+        "delivered_price": 25.68,
+        "comparison_price": 25.68,
         "shipping_known": true,
-        "shipping_text": "FREE",
+        "shipping_text": "$8.69",
         "market_state": "ACTIVE_BIN_API",
         "source": "ebaysoldlistingsapi_active",
-        "seller": "cardpalace",
-        "listing_id": "237270221875",
-        "thumbnail_url": "https://i.ebayimg.com/images/g/dzQAAeSwFHdrLBG-/s-l1600.jpg"
+        "seller": "v6v2964",
+        "listing_id": "406711687870",
+        "thumbnail_url": "https://i.ebayimg.com/images/g/y5kAAeSwUalpmSjw/s-l1600.jpg"
       },
       "reason": "lowest exact-match active eBay BIN from authenticated active-listings API",
       "source": "collectaio_public_api",
@@ -8970,12 +8970,12 @@
       "public_ebay_reason": "authenticated active API snapshot",
       "active_market": {
         "basis": "ebaysoldlistingsapi_active",
-        "floor": 254.99,
-        "snapshot_date": "2026-12-31",
-        "updated_at": "2026-12-31T21:26:37.708482+00:00",
+        "floor": 25.68,
+        "snapshot_date": "2027-01-01",
+        "updated_at": "2027-01-01T23:38:22.800966+00:00",
         "listing_count": 30,
         "stale": false,
-        "freshness_days": 0.83
+        "freshness_days": 0.0
       }
     },
     "one-piece-prb-01": {
